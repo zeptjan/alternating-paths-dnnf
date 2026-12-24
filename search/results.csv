@@ -1,0 +1,429 @@
+search,position,title,link
+OpenAlex0,1,Improved lower bounds for the maximum order of an induced acyclic subgraph,https://doi.org/10.7151/dmgt.2642
+OpenAlex0,2,On induced acyclic subgraphs in sparse random digraphs,https://doi.org/10.1016/j.endm.2011.09.052
+OpenAlex0,3,On the size of induced acyclic subgraphs in random digraphs,https://doi.org/10.46298/dmtcs.422
+OpenAlex0,4,Induced acyclic subgraphs in random digraphs: Improved bounds,https://doi.org/10.46298/dmtcs.2795
+OpenAlex0,5,Improved Bounds on Induced Acyclic Subgraphs in Random Digraphs,https://doi.org/10.1137/140980181
+OpenAlex0,6,Finding Induced Acyclic Subgraphs in Random Digraphs,https://doi.org/10.37236/1739
+OpenAlex0,7,Lower Bounds For Induced Forests in Cubic Graphs,https://doi.org/10.4153/cmb-1987-028-5
+OpenAlex0,8,List coloring digraphs,https://doi.org/10.1002/jgt.22170
+OpenAlex0,9,Feedback vertex sets of digraphs with bounded maximum degree,https://doi.org/10.1016/j.disc.2026.115390
+OpenAlex0,10,Two results on the digraph chromatic number,https://doi.org/10.1016/j.disc.2012.01.028
+OpenAlex0,11,Eternal dominating sets on digraphs and orientations of graphs,https://doi.org/10.1016/j.dam.2020.10.024
+OpenAlex0,12,Embedding induced trees in sparse expanding graphs,https://doi.org/10.48550/arxiv.2406.04260
+OpenAlex0,13,Acyclic Sets and Colorings in Digraphs Under Restrictions on Degrees and Cycle Lengths,https://doi.org/10.1002/jgt.70130
+OpenAlex0,14,Feedback Vertex Sets in (Directed) Graphs of Bounded Degeneracy or Treewidth,https://doi.org/10.37236/10914
+OpenAlex0,15,Optimal Edge Counters for Exact Basic Block Profiles,https://doi.org/10.5281/zenodo.25417724
+OpenAlex0,16,Feedback vertex sets in oriented graphs,https://doi.org/10.48550/arxiv.2607.13895
+OpenAlex0,17,A proof of the equitable vertex arboricity conjecture,https://doi.org/10.48550/arxiv.2611.40441
+OpenAlex0,18,A generalization of Witsenhausen's zero-error rate for directed graphs,https://doi.org/10.1109/isit.2014.6875357
+OpenAlex0,19,Vertex partition of sparse graphs,https://doi.org/10.70675/9818ede9z001cz4a4cz94b2z8e8d4abab62a
+OpenAlex0,20,"Graph Entropy, Network Coding and Guessing games",https://doi.org/10.48550/arxiv.0711.4175
+OpenAlex0,21,Statistical Inference of a Ranked Community in a Directed Graph,https://doi.org/10.1145/3717823.3718280
+OpenAlex0,22,Brooks-type results for coloring of digraphs,https://openalex.org/W2310974924
+OpenAlex0,23,Feedback vertex sets of planar digraphs with fixed digirth,https://doi.org/10.48550/arxiv.2605.12279
+OpenAlex0,24,Some topics on digraph colouring,https://doi.org/10.70675/06c1f48fzf078z4707zb113z412dc824f65a
+OpenAlex0,25,Planar Digraphs without Large Acyclic Sets,https://doi.org/10.1002/jgt.22061
+OpenAlex0,26,A classification of isomorphism-invariant random digraphs,https://doi.org/10.55016/ojs/cdm.v15i3.62742
+OpenAlex0,27,Parameterizing above or below guaranteed values,https://doi.org/10.1016/j.jcss.2008.08.004
+OpenAlex0,28,"On Complexity, Computation, and Graph Homomorphisms",https://openalex.org/W7252506963
+OpenAlex0,29,Coloring Tournaments with Few Colors: Algorithms and Complexity,https://openalex.org/W4388782570
+OpenAlex0,30,Coloring Tournaments with Few Colors: Algorithms and Complexity,https://doi.org/10.1137/23m1602127
+OpenAlex0,31,Coloring Tournaments with Few Colors: Algorithms and Complexity,https://doi.org/10.4230/lipics.esa.2023.71
+OpenAlex0,32,"On Boolean functions, symmetric cryptography and algebraic coding theory",https://doi.org/10.15168/11572_369089
+OpenAlex0,33,An Information Theoretic Converse for the “Consecutive Complete–S” PICOD Problem,https://doi.org/10.1109/itw.2018.8613483
+OpenAlex0,34,Competence in lexical semantics,https://doi.org/10.18653/v1/s15-1019
+OpenAlex0,35,Graph domination and reconfiguration problems,https://doi.org/10.70675/1d366b25z29b0z4b44zaef4z87e889a6ee49
+OpenAlex1,1,Bounding the feedback vertex number of digraphs in terms of vertex degrees,https://doi.org/10.1016/j.dam.2011.01.006
+OpenAlex1,2,Feedback Arc Number and Feedback Vertex Number of Cartesian Product of Directed Cycles,https://doi.org/10.1155/2019/7028573
+OpenAlex1,3,Computing the degreewidth of a digraph is hard,https://doi.org/10.46298/dmtcs.14299
+OpenAlex1,4,A fully polynomial parameterized algorithm for counting the number of reachable vertices in a digraph,https://doi.org/10.1016/j.ipl.2021.106137
+OpenAlex1,5,Algorithms and Hardness for Geodetic Set on Tree-Like Digraphs,https://doi.org/10.1007/978-3-032-17156-6_14
+OpenAlex1,6,Improved lower bounds for the maximum order of an induced acyclic subgraph,https://doi.org/10.7151/dmgt.2642
+OpenAlex1,7,Feedback vertex number of Sierpiński-type graphs,https://doi.org/10.48550/arxiv.1710.01947
+OpenAlex1,8,Packing cycles in planar and bounded-genus graphs,https://doi.org/10.1137/1.9781611977554.ch79
+OpenAlex1,9,Domination number and feedback vertex number of complements of line graphs,https://doi.org/10.1080/09728600.2022.2142863
+OpenAlex1,10,Feedback vertex number of Sierpi\'{n}ski-type graphs,https://doi.org/10.55016/ojs/cdm.v14i1.62415
+OpenAlex1,11,Finding Temporal Paths Under Waiting Time Constraints,https://doi.org/10.1007/s00453-021-00831-w
+OpenAlex1,12,Finding Temporal Paths Under Waiting Time Constraints,https://doi.org/10.4230/lipics.isaac.2020.30
+OpenAlex1,13,On the Hardness of Strong Metric Dimension,https://doi.org/10.4230/lipics.ipec.2026.28
+OpenAlex1,14,On the Parameterized Complexity of Bounded-Density Vertex Deletion,https://doi.org/10.4230/lipics.mfcs.2026.67
+OpenAlex1,15,Compositional Algorithms on Compositional Data: Deciding Sheaves on Presheaves,https://doi.org/10.48550/arxiv.2302.05575
+OpenAlex1,16,Realizing temporal graphs from fastest travel times,https://doi.org/10.4230/lipics.sand.2024.16
+OpenAlex1,17,Temporal graph realization from fastest paths,https://doi.org/10.1016/j.tcs.2025.115508
+OpenAlex1,18,Towards a Polynomial Kernel for Directed Feedback Vertex Set,https://doi.org/10.4230/lipics.mfcs.2017.36
+OpenAlex1,19,Towards a Polynomial Kernel for Directed Feedback Vertex Set,https://doi.org/10.1007/s00453-020-00777-5
+OpenAlex1,20,Attractor separation and signed cycles in asynchronous Boolean networks,https://doi.org/10.1016/j.tcs.2023.113706
+OpenAlex1,21,Finite Certificates and Signed Structure in Ecological Coexistence,https://doi.org/10.5281/zenodo.22758636
+OpenAlex1,22,Conflict-Free Cuts: Exploring the Boundaries of Tractability,https://doi.org/10.48550/arxiv.2611.15846
+OpenAlex1,23,"Better Late, Then? The Hardness of Choosing Delays to Meet Passenger Demands in Temporal Graphs",https://doi.org/10.4230/lipics.sand.2025.7
+OpenAlex1,24,Parameterized Complexity of the Star Decomposition Problem,https://doi.org/10.2139/ssrn.5288504
+OpenAlex1,25,"Exact minimum size on the first interior shell of the Bougard-Joret problem, with the extremal graphs at independence numbers two and k-1",https://doi.org/10.5281/zenodo.22315251
+OpenAlex1,26,On Structural Parameterizations of the Edge Disjoint Paths Problem,https://doi.org/10.1007/s00453-020-00795-3
+OpenAlex1,27,Optimal Edge Counters for Exact Basic Block Profiles,https://doi.org/10.5281/zenodo.25417724
+OpenAlex1,28,Minimal redundant sets in graphs of girth at least five: enumeration and counting,https://doi.org/10.5281/zenodo.24791459
+OpenAlex1,29,The uniform Turán density of large stars,https://doi.org/10.48550/arxiv.2409.03699
+OpenAlex1,30,How to Knock Out Feedback Circuits in Gene Networks?,https://doi.org/10.1007/978-3-642-20164-6_14
+OpenAlex1,31,Un nouveau modèle de protection de graphes : problème de l'ensemble de rebouclement éternel,https://doi.org/10.70675/937fa06aza322z4a66z9730ze992ca1589df
+OpenAlex1,32,Sparse Weyl operators: a uniform binary rank theorem and sharp erasure thresholds,https://doi.org/10.5281/zenodo.24657034
+OpenAlex1,33,FEEDBACK NUMBERS OF FLOWER SNARK AND RELATED GRAPHS,https://doi.org/10.12732/ijpam.v93i4.5
+OpenAlex1,34,Surveys in Combinatorics 2026,https://doi.org/10.1017/9781009766012
+OpenAlex1,35,Tractability Barriers for Parameterized (Geo)Metric Graph Problems,https://doi.org/10.34726/hss.2026.147314
+OpenAlex2,1,$L_2$ Turán Problems for Small Tournaments and Stability,https://doi.org/10.48550/arxiv.2609.05042
+OpenAlex3,1,On the structure of oriented graphs and digraphs with forbidden tournaments or cycles,https://doi.org/10.1016/j.jctb.2016.12.008
+OpenAlex3,2,A container theorem for general digraphs with forbidden subdigraphs,https://doi.org/10.48550/arxiv.2603.18542
+OpenAlex3,3,Almost all $C_k$-free oriented graphs have $Θ(n)$ backwards edges,https://doi.org/10.48550/arxiv.2603.18553
+OpenAlex3,4,Integer Colorings with No Rainbow 3-Term Arithmetic Progression,https://doi.org/10.37236/10249
+OpenAlex3,5,"Online containers for hypergraphs, with applications to linear equations",https://doi.org/10.1016/j.jctb.2016.05.011
+OpenAlex3,6,Typical Structure of Oriented Graphs and Digraphs with Forbidden Blow-Up Transitive Triangles,https://doi.org/10.3390/sym14122551
+OpenAlex3,7,Importance of PPP in water supply sector in developing countries: The case of Georgia,https://doi.org/10.15549/jeecar.v10i5.1458
+OpenAlex3,8,Asymptotic Theories of Classes Defined by Forbidden Homomorphisms,https://doi.org/10.48550/arxiv.2204.01404
+OpenAlex3,9,The typical structure of oriented graphs and digraphs with forbidden blow-up of transitive tournaments,https://doi.org/10.48550/arxiv.2605.18458
+OpenAlex3,10,Approach to development of mentoring potential in technical universities through the example of the Ural Region of the Russian Federation,https://doi.org/10.5937/jaes16-19487
+OpenAlex3,11,The typical structure of oriented graphs and digraphs with forbidden blow-up of transitive tournaments,https://doi.org/10.48550/arxiv.2603.18565
+OpenAlex3,12,Un modelo educativo para la clasificación de factores que afectan la eficiencia de la reurbanización del entorno y la reubicación de empresas industriales,https://doi.org/10.17162/au.v11i2.651
+OpenAlex3,13,THE METHOD OF HYPERGRAPH CONTAINERS,https://doi.org/10.1142/9789813272880_0172
+OpenAlex3,14,The Number of Triple Systems Without Even Cycles,https://doi.org/10.1007/s00493-018-3765-6
+OpenAlex3,15,Oriented Riordan graphs and their fractal property,https://doi.org/10.48550/arxiv.2009.01677
+OpenAlex3,16,Factors to Improve Publication Productivity in Russian Universities,https://doi.org/10.3390/publications9020021
+OpenAlex3,17,"DISCRETE METRIC SPACES: STRUCTURE, ENUMERATION, AND 0-1 LAWS",https://doi.org/10.1017/jsl.2019.52
+OpenAlex3,18,"Multicolor containers, extremal entropy, and counting",https://doi.org/10.1002/rsa.20777
+OpenAlex3,19,Structure and enumeration theorems for hereditary properties in finite relational languages,https://doi.org/10.1016/j.apal.2018.01.002
+OpenAlex3,20,Multicolour containers and the entropy of decorated graph limits,https://doi.org/10.48550/arxiv.1607.08152
+OpenAlex3,21,Gallai-Ramsey numbers for graphs and their generalizations,https://doi.org/10.3990/1.9789036552486
+OpenAlex3,22,"Extremal problems on graphs, directed graphs and hypergraphs",https://openalex.org/W2298083910
+OpenAlex4,1,Improving the Caro–Wei bound and applications to Turán stability,https://doi.org/10.1016/j.dam.2024.06.006
+OpenAlex4,2,The additive error in local Turán stability,https://doi.org/10.5281/zenodo.25259513
+OpenAlex4,3,A positive square-energy strengthening of Turán's theorem,https://doi.org/10.48550/arxiv.2607.18044
+OpenAlex4,4,Lower bounds on the independence number of a graph in terms of degrees,https://doi.org/10.48550/arxiv.2512.16326
+OpenAlex4,5,On the independence number in subcubic graphs,https://doi.org/10.48550/arxiv.2509.08367
+OpenAlex4,6,An explicit 19/5 covering bound for four-partite hypergraphs,https://doi.org/10.5281/zenodo.25029316
+OpenAlex4,7,Random independent sets and local sparsity,https://doi.org/10.48550/arxiv.2609.04654
+OpenAlex4,8,Fractional coloring with local demands and applications to degree-sequence bounds on the independence number,https://doi.org/10.1016/j.jctb.2024.07.002
+OpenAlex4,9,Partitions of graphs into small and large sets,https://doi.org/10.1016/j.dam.2013.02.038
+OpenAlex4,10,Lower bounds for the independence and k -independence number of graphs using the concept of degenerate degrees,https://doi.org/10.1016/j.dam.2015.09.023
+OpenAlex5,1,Chromatic Number and Dichromatic Polynomial of Digraphs,https://doi.org/10.48550/arxiv.1711.06293
+OpenAlex5,2,Improved lower bounds for the maximum order of an induced acyclic subgraph,https://doi.org/10.7151/dmgt.2642
+OpenAlex5,3,Feedback vertex sets of digraphs with bounded maximum degree,https://doi.org/10.1016/j.disc.2026.115390
+OpenAlex5,4,Cross-Characteristic Dyadic Clique Merging: Subexponential Bounds for Composite-Modulus Matching-Vector Families and Restricted Set Systems,https://doi.org/10.5281/zenodo.24890634
+OpenAlex5,5,Stable curves and chromatic polynomials,https://doi.org/10.1016/j.aim.2026.111110
+OpenAlex6,1,Feedback vertex sets of digraphs with bounded maximum degree,https://doi.org/10.1016/j.disc.2026.115390
+OpenAlex6,2,"Lean 4 formalization of ""Feedback vertex sets of digraphs with bounded maximum degree"" (arxiv:2512.01676)",https://openalex.org/W7248047805
+OpenAlex6,3,Feedback vertex sets in oriented graphs,https://doi.org/10.48550/arxiv.2607.13895
+OpenAlex7,1,Improving the Caro–Wei bound and applications to Turán stability,https://doi.org/10.1016/j.dam.2024.06.006
+OpenAlex7,2,Localization of the Caro-Wei bound and its applications to bipartiteness,https://doi.org/10.48550/arxiv.2609.00210
+OpenAlex7,3,Partitions of graphs into small and large sets,https://doi.org/10.1016/j.dam.2013.02.038
+OpenAlex7,4,On the difference between clique partition and clique covering numbers of graphs,https://doi.org/10.48550/arxiv.2608.11536
+OpenAlex7,5,The additive error in local Turán stability,https://doi.org/10.5281/zenodo.25259513
+OpenAlex7,6,"Annihilation, Independence, and Residue: Sharp Matching Bounds for the Annihilation Gap and a TxGraffiti Application",https://doi.org/10.48550/arxiv.2607.01438
+OpenAlex7,7,Bounding the feedback vertex number of digraphs in terms of vertex degrees,https://doi.org/10.1016/j.dam.2011.01.006
+OpenAlex7,8,New Results on $k$-Independence of Graphs,https://doi.org/10.37236/5730
+OpenAlex7,9,Bounds for the independence number of a graph,https://doi.org/10.25772/b95b-c733
+OpenAlex7,10,A positive square-energy strengthening of Turán's theorem,https://doi.org/10.48550/arxiv.2607.18044
+OpenAlex7,11,Fractional coloring with local demands and applications to degree-sequence bounds on the independence number,https://doi.org/10.1016/j.jctb.2024.07.002
+OpenAlex7,12,Havel--Hakimi Residues of Common-Divisor Graphs: Complete Asymptotics and Prime-Counting Structure,https://doi.org/10.48550/arxiv.2608.04040
+OpenAlex7,13,A note on the clique number of complete $k$-partite graphs,https://doi.org/10.48550/arxiv.1507.01613
+OpenAlex7,14,Independence and k-independence in graphs in terms of degrees,https://openalex.org/W2605752550
+OpenAlex7,15,Independence number of power and commuting hypergraphs of finite groups,https://doi.org/10.61091/um129-08
+OpenAlex7,16,A Uniform Bound for the Erdős–Gyárfás Balanced-Colouring Conjecture,https://doi.org/10.5281/zenodo.25246550
+OpenAlex7,17,"The largest Laplacian eigenvalue of induced-$K_{1,r}$-free graphs",https://doi.org/10.48550/arxiv.2607.09390
+OpenAlex7,18,Independent Set Size Approximation in Graph Streams,https://doi.org/10.48550/arxiv.1702.08299
+OpenAlex7,19,On expectations and variances in the hard-core model on bounded degree graphs,https://doi.org/10.48550/arxiv.2505.13396
+OpenAlex7,20,When Algorithms for Maximal Independent Set and Maximal Matching Run in Sublinear Time,https://doi.org/10.4230/lipics.icalp.2019.17
+OpenAlex7,21,Das graphentheoretische Dominanzproblem als stetiges Optimierungsproblem,https://openalex.org/W1144116745
+OpenAlex7,22,A Vertex-Localized Positive Square-Energy Strengthening of Turán's Theorem,https://doi.org/10.48550/arxiv.2608.24861
+OpenAlex7,23,When entropy meets Turán: New proofs and hypergraph Turán results,https://doi.org/10.1112/jlms.70473
+OpenAlex7,24,On the Turán number of the expansion of the book,https://doi.org/10.48550/arxiv.2609.01910
+OpenAlex7,25,On the Turán number of the expansion of the $t$-fan,https://doi.org/10.48550/arxiv.2505.11105
+OpenAlex7,26,"The Exact Stabilization Time of Self-Stabilizing Coloring: Mean, Variance, and Distribution",https://doi.org/10.48550/arxiv.2611.17989
+OpenAlex7,27,Random independent sets and local sparsity,https://doi.org/10.48550/arxiv.2609.04654
+OpenAlex7,28,Learning Conditional Averages,https://doi.org/10.48550/arxiv.2602.11920
+OpenAlex7,29,Global optimization of fractional programs with applications to engineering and management problems,https://doi.org/10.32657/10356/72451
+OpenAlex7,30,Fair domination in graphs,https://doi.org/10.1016/j.disc.2012.05.006
+OpenAlex7,31,Correlation-Aware Contextual Bandits with Surrogate Rewards for LLM Routing,https://doi.org/10.48550/arxiv.2607.09015
+OpenAlex7,32,Algorithms for the Maximum Independent Set Problem,https://openalex.org/W2134007499
+OpenAlex7,33,Simultaneous Domination in Graphs,https://doi.org/10.1007/s00373-013-1353-5
+OpenAlex7,34,Erdős-Gyárfás Balanced Five-Colorings,https://doi.org/10.48550/arxiv.2610.24484
+OpenAlex7,35,Packing and Covering Balls in Graphs Excluding a Minor,https://doi.org/10.1007/s00493-020-4423-3
+OpenAlex8,1,Oriented trees in digraphs,https://doi.org/10.1016/j.disc.2013.01.011
+OpenAlex8,2,Minimum Acyclic Number and Maximum Dichromatic Number of Oriented Triangle-Free Graphs of a Given Order,https://doi.org/10.37236/12862
+OpenAlex8,3,Improved lower bounds for the maximum order of an induced acyclic subgraph,https://doi.org/10.7151/dmgt.2642
+OpenAlex8,4,Digraph colouring,https://doi.org/10.70675/e7fd4261zb238z43eez82ebz50121f91adf4
+OpenAlex8,5,Some topics on digraph colouring,https://doi.org/10.70675/06c1f48fzf078z4707zb113z412dc824f65a
+OpenAlex8,6,Problems in spectral and extremal graph theory,https://openalex.org/W7216986538
+OpenAlex8,7,Feedback-arc robustness in random orientations of pseudorandom triangle-free graphs,https://doi.org/10.48550/arxiv.2607.22044
+OpenAlex9,1,Improved lower bounds for the maximum order of an induced acyclic subgraph,https://doi.org/10.7151/dmgt.2642
+OpenAlex9,2,Feedback vertex sets of digraphs with bounded maximum degree,https://doi.org/10.1016/j.disc.2026.115390
+Crossref0,1,Acyclic Digraph,https://doi.org/10.1007/978-1-4419-9863-7_100023
+Crossref0,2,The acyclic disconnection of a digraph,https://doi.org/10.1016/s0012-365x(99)90123-1
+Crossref0,3,The acyclic disconnection of a digraph,https://doi.org/10.1016/s0012-365x(98)00266-0
+Crossref0,4,Computing rooted communication reliability in an almost acyclic digraph,https://doi.org/10.1002/net.3230210507
+Crossref0,5,Linear Turán numbers of acyclic triple systems,https://doi.org/10.1016/j.ejc.2021.103435
+Crossref0,6,The size distribution for Markov equivalence classes of acyclic digraph models,https://doi.org/10.1016/s0004-3702(02)00264-3
+Crossref0,7,On the number of connected convex subgraphs of a connected acyclic digraph,https://doi.org/10.1016/j.dam.2008.07.010
+Crossref0,8,Formulas for counting acyclic digraph Markov equivalence classes,https://doi.org/10.1016/j.jspi.2004.10.007
+Crossref0,9,The covering values for acyclic digraph games,https://doi.org/10.1007/s00182-010-0264-4
+Crossref0,10,An O(V) algorithm M for computing transitive reduction of a planar acyclic digraph,https://doi.org/10.1145/503896.503902
+Crossref0,11,On the Number of Maximal Vertices of a Random Acyclic Digraph,https://doi.org/10.1137/1120047
+Crossref0,12,On the shape of a random acyclic digraph,https://doi.org/10.1017/s0305004100068195
+Crossref0,13,Enumeration of connected components of acyclic digraph,https://doi.org/10.1080/09720529.2021.1965299
+Crossref0,14,Bounds on the acyclic disconnection of a digraph,https://doi.org/10.1007/s40590-024-00687-4
+Crossref0,15,On the distribution of the transitive closure in a random acyclic digraph,https://doi.org/10.1007/3-540-57273-2_69
+Crossref0,16,Stability Estimates for Triangle Counts under the Spectral Turán Condition,https://doi.org/10.12677/pm.2026.163063
+Crossref0,17,Visible-Light-Induced FeCl3Promoted Dehydroxypropylative Selenylation of Acyclic Alcohols,https://doi.org/10.1021/acs.joc.6c00222.s001
+Crossref0,18,Strong Turán Stability,https://doi.org/10.37236/4717
+Crossref0,19,The Linear Turán Numbers of Acyclic Linear 4-graphs,https://doi.org/10.1007/s10255-025-0013-x
+Crossref0,20,A Hypergraph Turán Problem with No Stability,https://doi.org/10.1007/s00493-021-4561-2
+Crossref1,1,Improved Analysis of Highest-Degree Branching for Feedback Vertex Set,https://doi.org/10.1007/s00453-021-00815-w
+Crossref1,2,Minimum Vertex Dominating Set Algorithm Using Maximum Degree Vertex Adjacent to Minimum Degree Vertex Selection Method,https://doi.org/10.14801/kiitr.2013.11.11.37
+Crossref1,3,On the feedback vertex set problem for a planar graph,https://doi.org/10.1007/bf02684436
+Crossref1,4,On the nonseparating independent set problem and feedback set problem for graphs with no vertex degree exceeding three,https://doi.org/10.1016/0012-365x(88)90226-9
+Crossref1,5,Subset Feedback Vertex Set and Subset Vertex Cover on AT-free Graphs,https://doi.org/10.2139/ssrn.7276485
+Crossref1,6,On minimal feedback vertex sets of a digraph,https://doi.org/10.1109/tcs.1975.1083970
+Crossref1,7,Supplemental Information 6: Our code for solving the feedback vertex set problem (Undirected version).,https://doi.org/10.7717/peerj-cs.1245/supp-6
+Crossref1,8,Feedback Vertex Set,https://doi.org/10.1007/978-3-662-04565-7_6
+Crossref1,9,Supplemental Information 5: Our code for solving the feedback vertex set problem (Directed version).,https://doi.org/10.7717/peerj-cs.1245/supp-5
+Crossref1,10,"Peer Review #2 of ""Dynamic thresholding search for the feedback vertex set problem (v0.1)""",https://doi.org/10.7287/peerj-cs.1245v0.1/reviews/2
+Crossref1,11,More general minimum feedback arc set: Statistically defining information system digraph,https://doi.org/10.1109/elmar.2016.7731755
+Crossref1,12,Undirected Feedback Vertex Set,https://doi.org/10.1007/978-1-4939-2864-4_450
+Crossref1,13,The average order of a connected vertex set in $K_m \times P_n$,https://doi.org/10.2139/ssrn.6839361
+Crossref1,14,"Peer Review #1 of ""Dynamic thresholding search for the feedback vertex set problem (v0.1)""",https://doi.org/10.7287/peerj-cs.1245v0.1/reviews/1
+Crossref1,15,"Peer Review #2 of ""Dynamic thresholding search for the feedback vertex set problem (v0.2)""",https://doi.org/10.7287/peerj-cs.1245v0.2/reviews/2
+Crossref1,16,Seymour Vertex and Sullivan Vertex in Digraph and Random Tournament1,https://doi.org/10.2139/ssrn.4334387
+Crossref1,17,Vertex degrees close to the average degree,https://doi.org/10.1016/j.disc.2023.113599
+Crossref1,18,Classifying Subset Feedback Vertex Set for $H$-Free Graphs,https://doi.org/10.2139/ssrn.4673286
+Crossref1,19,The vertex degree and component structure in the Cayley coset digraph,https://doi.org/10.26637/mjm1402/013
+Crossref1,20,Solving Subset Feedback Vertex Set in Chordal Graphs Faster than 2^K,https://doi.org/10.2139/ssrn.5126050
+Crossref2,1,Packing of three copies of a digraph into the transitive tournament,https://doi.org/10.7151/dmgt.1243
+Crossref2,2,INVERSE EXTREMAL DIGRAPH PROBLEMS,https://doi.org/10.1016/b978-0-444-86893-0.50013-9
+Crossref2,3,"Digraph extremal problems, hypergraph extremal problems, and the densities of graph structures",https://doi.org/10.1016/0012-365x(84)90178-x
+Crossref2,4,Algorithmic Solution of Extremal Digraph Problems,https://doi.org/10.2307/2000222
+Crossref2,5,Algorithmic solution of extremal digraph problems,https://doi.org/10.1090/s0002-9947-1985-0808730-0
+Crossref2,6,On minimal feedback vertex sets of a digraph,https://doi.org/10.1109/tcs.1975.1083970
+Crossref2,7,Regular Digraphs Containing a Given Digraph,https://doi.org/10.4153/cmb-1984-020-0
+Crossref2,8,ON THE DICHROMATIC INDEX OF A DIGRAPH,https://doi.org/10.1080/16073606.1996.9631842
+Crossref2,9,"On clique‐extremal (p,q)‐graphs",https://doi.org/10.1002/net.3230040408
+Crossref2,10,Extremal Bipartite Graphs with Given Parameters on the Resistance–Harary Index,https://doi.org/10.3390/sym11050615
+Crossref2,11,The Number of Lines in a Digraph of Each Connectedness Category,https://doi.org/10.1137/1003061
+Crossref2,12,The maximal transitive subtournaments of a digraph: the τ operator,https://doi.org/10.21711/231766362023/rmc557
+Crossref2,13,Extremal Graphs with Respect to Harary Index,https://doi.org/10.1007/978-3-662-45843-3_2
+Crossref2,14,An Infinite Highly Arc-transitive Digraph,https://doi.org/10.1006/eujc.1996.0099
+Crossref2,15,Transitive digraph groups,https://doi.org/10.1088/1742-6596/1546/1/012093
+Crossref2,16,On the out-domination and in-domination numbers of a digraph,https://doi.org/10.1016/s0012-365x(99)90059-6
+Crossref2,17,Algorithmus 26 An algorithm for finding the transitive closure of a digraph,https://doi.org/10.1007/bf02252839
+Crossref2,18,Boundedness of optimal matrices in extremal multigraph and digraph problems,https://doi.org/10.1007/bf01202793
+Crossref2,19,An extremal function for digraph subcontraction,https://doi.org/10.1002/(sici)1097-0118(199603)21:3<343::aid-jgt10>3.0.co;2-i
+Crossref2,20,Extremal Digraph Results for Topological Complete Subgraphs,https://doi.org/10.1006/eujc.1998.0231
+Crossref3,1,Acyclic Digraph,https://doi.org/10.1007/978-1-4419-9863-7_100023
+Crossref3,2,Acyclic subgraph is hard,https://doi.org/10.31219/osf.io/c3gmu
+Crossref3,3,Acyclic Subgraph Based Descriptor Spaces for Chemical Compound Retrieval and Classification,https://doi.org/10.21236/ada444816
+Crossref3,4,The acyclic disconnection of a digraph,https://doi.org/10.1016/s0012-365x(99)90123-1
+Crossref3,5,The acyclic disconnection of a digraph,https://doi.org/10.1016/s0012-365x(98)00266-0
+Crossref3,6,Maximum Acyclic Subgraph Under Negative Disjunctive Constraints,https://doi.org/10.2139/ssrn.4789545
+Crossref3,7,Computing rooted communication reliability in an almost acyclic digraph,https://doi.org/10.1002/net.3230210507
+Crossref3,8,An efficient reduction technique for degree-constrained subgraph and bidirected network flow problems,https://doi.org/10.1145/800061.808776
+Crossref3,9,Acyclic Bidirected and Skew-Symmetric Graphs: Algorithms and Structure,https://doi.org/10.1007/11753728_6
+Crossref3,10,Maximum Upward Planar Subgraph of a Single-Source Embedded Digraph,https://doi.org/10.1007/978-3-642-14031-0_14
+Crossref3,11,The size distribution for Markov equivalence classes of acyclic digraph models,https://doi.org/10.1016/s0004-3702(02)00264-3
+Crossref3,12,On the acyclic subgraph polytope,https://doi.org/10.1007/bf01582009
+Crossref3,13,Approximations for the maximum acyclic subgraph problem,https://doi.org/10.1016/0020-0190(94)00086-7
+Crossref3,14,On the number of connected convex subgraphs of a connected acyclic digraph,https://doi.org/10.1016/j.dam.2008.07.010
+Crossref3,15,Precise Values for the Strong Subgraph 3-Arc-Connectivity of Cartesian Products of Some Digraph Classes,https://doi.org/10.1142/s0219265921500365
+Crossref3,16,Formulas for counting acyclic digraph Markov equivalence classes,https://doi.org/10.1016/j.jspi.2004.10.007
+Crossref3,17,The covering values for acyclic digraph games,https://doi.org/10.1007/s00182-010-0264-4
+Crossref3,18,Tight Bounds for the Maximum Acyclic Subgraph Problem,https://doi.org/10.1006/jagm.1997.0864
+Crossref3,19,"Molecular Directed, Bidirected, and Multidirected graphs",https://doi.org/10.26434/chemrxiv-2025-19ztm
+Crossref3,20,An O(V) algorithm M for computing transitive reduction of a planar acyclic digraph,https://doi.org/10.1145/503896.503902
+Crossref5,1,On the Minimum Number of <i>k</i>-Cliques in Graphs with Restricted Independence Number,https://doi.org/10.1017/s0963548301004722
+Crossref5,2,Minimum Number of<i>k</i>-Cliques in Graphs with Bounded Independence Number,https://doi.org/10.1017/s0963548313000357
+Crossref5,3,Turán number of two vertex-disjoint copies of cliques,https://doi.org/10.21136/cmj.2024.0461-23
+Crossref5,4,Graphs Attaining the Extremal Second Betti Number within Two Edges of a Turán Graph,https://doi.org/10.2139/ssrn.7793219
+Crossref5,5,On Generalized Turán Number of Two Disjoint Cliques,https://doi.org/10.1007/s00373-022-02518-7
+Crossref5,6,Turán number of four vertex-disjoint cliques,https://doi.org/10.1016/j.dam.2026.12.026
+Crossref5,7,The Maximum Number of Cliques in Graphs with Given Fractional Matching Number and Minimum Degree,https://doi.org/10.2139/ssrn.4814560
+Crossref5,8,Cycle-Saturated Graphs with Minimum Number of Edges,https://doi.org/10.1002/jgt.21668
+Crossref5,9,Independence Number of Graphs with a Prescribed Number of Cliques,https://doi.org/10.37236/7598
+Crossref5,10,On the minimum number of vertices and edges in a graph with a given number of spanning trees,https://doi.org/10.21136/cpm.1973.117780
+Crossref5,11,Generalized Turán results for disjoint cliques,https://doi.org/10.1016/j.disc.2024.114024
+Crossref5,12,On the Turán Number of Edge Blow-Ups of Cliques,https://doi.org/10.1137/23m1623240
+Crossref5,13,On the Ramsey–Turán number with small s-independence number,https://doi.org/10.1016/j.jctb.2016.09.002
+Crossref5,14,The maximum number of cliques in graphs with given fractional matching number and minimum degree,https://doi.org/10.1016/j.dam.2025.09.010
+Crossref5,15,Generalized Turán results for intersecting cliques,https://doi.org/10.1016/j.disc.2023.113710
+Crossref5,16,Packing Cliques in Graphs with Independence Number 2,https://doi.org/10.1017/s0963548306008194
+Crossref5,17,Planar Turán number of the disjoint union of cycles,https://doi.org/10.1016/j.dam.2023.09.021
+Crossref5,18,A note on the Turán number of disjoint union of wheels,https://doi.org/10.1016/j.disc.2021.112570
+Crossref5,19,A new Turán-type theorem for cliques in graphs,https://doi.org/10.1016/j.disc.2003.11.007
+Crossref5,20,Ramsey-Turán Numbers for Intersecting Odd Cliques,https://doi.org/10.1007/s00373-026-03070-4
+Crossref6,1,Acyclic Digraph,https://doi.org/10.1007/978-1-4419-9863-7_100023
+Crossref6,2,Seymour Vertex and Sullivan Vertex in Digraph and Random Tournament1,https://doi.org/10.2139/ssrn.4334387
+Crossref6,3,The vertex degree and component structure in the Cayley coset digraph,https://doi.org/10.26637/mjm1402/013
+Crossref6,4,Acyclic vertex coloring of graphs of maximum degree six,https://doi.org/10.1016/j.disc.2014.01.022
+Crossref6,5,Acyclic vertex coloring of graphs of maximum degree 5,https://doi.org/10.1016/j.disc.2010.10.024
+Crossref6,6,Computing the degree of a vertex in the skeleton of acyclic Birkhoff polytopes,https://doi.org/10.1016/j.laa.2015.02.005
+Crossref6,7,Acyclic Vertex Coloring of Graphs of Maximum Degree Six,https://doi.org/10.1016/j.endm.2009.11.030
+Crossref6,8,The acyclic disconnection of a digraph,https://doi.org/10.1016/s0012-365x(99)90123-1
+Crossref6,9,The acyclic disconnection of a digraph,https://doi.org/10.1016/s0012-365x(98)00266-0
+Crossref6,10,Minimum Vertex Dominating Set Algorithm Using Maximum Degree Vertex Adjacent to Minimum Degree Vertex Selection Method,https://doi.org/10.14801/kiitr.2013.11.11.37
+Crossref6,11,Offline Reachability in Directed Acyclic Graphs under Vertex Failures,https://doi.org/10.2139/ssrn.7692598
+Crossref6,12,"Study on Vertex Degree, Edge Degree, Leap Degree, and Eccentricity of Neutrosophic Graphs",https://doi.org/10.21275/mr261021172836
+Crossref6,13,Computing rooted communication reliability in an almost acyclic digraph,https://doi.org/10.1002/net.3230210507
+Crossref6,14,A low degree vertex elimination with high degree vertex selection heuristic for strongly connected dominating and absorbent sets in wireless Ad-Hoc networks. (c2011),https://doi.org/10.26756/th.2011.59
+Crossref6,15,Tropical Vertex-Disjoint Cycles of a Vertex-Colored Digraph: Barter Exchange with Multiple Items Per Agent,https://doi.org/10.23638/dmtcs-20-2-1
+Crossref6,16,"Digraph searching, directed vertex separation and directed pathwidth",https://doi.org/10.1016/j.dam.2007.08.045
+Crossref6,17,A vertex weighted Bartholdi zeta function for a digraph,https://doi.org/10.1007/s00013-022-01758-6
+Crossref6,18,Digraph Groups Without Leaf Having An Arc Count One Greater Than Their Vertex,https://doi.org/10.17776/csj.1656241
+Crossref6,19,Vertex partitioning of graphs into odd induced subgraphs,https://doi.org/10.7151/dmgt.2371
+Crossref6,20,Vertex Partitions under Size-Adaptive Degree Constraints,https://doi.org/10.2139/ssrn.7330469
+Crossref7,1,Shortest alternating path algorithms,https://doi.org/10.1002/net.3230040404
+Crossref7,2,Simple alternating path problem,https://doi.org/10.1016/0012-365x(90)90276-n
+Crossref7,3,A novel temporal identity window generates alternating cardinal motor neuron subtypes in a single progenitor lineage,https://doi.org/10.1101/2020.02.12.946442
+Crossref7,4,Establishing performance bounds for alternating cooperative broadcasts under high path-loss,https://doi.org/10.1109/glocomw.2011.6162359
+Crossref7,5,A novel temporal identity window generates alternating cardinal motor neuron subtypes in a single progenitor lineage,https://doi.org/10.21203/rs.3.rs-26008/v1
+Crossref7,6,Circuit-Aware d-DNNF Compilation,https://doi.org/10.24963/ijcai.2025/496
+Crossref7,7,NEW EJECTION CHAIN AND ALTERNATING PATH METHODS FOR TRAVELING SALESMAN PROBLEMS,https://doi.org/10.1016/b978-0-08-040806-4.50037-x
+Crossref7,8,Computing Energy-Optimal Tests using DNNF Graphs,https://doi.org/10.36001/phmconf.2010.v2i1.1912
+Crossref7,9,Pruning Boolean d-DNNF Circuits Through Tseitin-Awareness,https://doi.org/10.1109/ictai62512.2024.00099
+Crossref7,10,A Novel Alternating Hierarchical Genetic Algorithm for UAV Coverage Path Planning,https://doi.org/10.23919/ccc64809.2025.11179693
+Crossref7,11,Finding alternating minimum cost path in a directed network using dynamic programming,https://doi.org/10.1016/0026-2714(77)90879-4
+Crossref7,12,Graphs with no M-alternating path between two vertices,https://doi.org/10.1016/j.disc.2003.08.002
+Crossref7,13,On the Performance of Alternating Concurrent Cooperative Transmissions in the High Path-Loss Attenuation Regime,https://doi.org/10.5296/npa.v4i2.1500
+Crossref7,14,Propagation complete encodings of smooth DNNF theories,https://doi.org/10.1007/s10601-022-09331-2
+Crossref7,15,A novel temporal identity window generates alternating Eve+/Nkx6+ motor neuron subtypes in a single progenitor lineage,https://doi.org/10.1186/s13064-020-00146-6
+Crossref7,16,Structured d-DNNF Is Not Closed under Negation,https://doi.org/10.24963/ijcai.2024/398
+Crossref7,17,An Improved Decision-DNNF Compiler,https://doi.org/10.24963/ijcai.2017/93
+Crossref7,18,IMORIME: Multi-objective UAV path planning via alternating reference points and relative-error guidance,https://doi.org/10.1016/j.displa.2026.103367
+Crossref7,19,High-dynamic detection method for laser fuze based on a pulse-FMCW time-alternating common-path architecture,https://doi.org/10.2139/ssrn.6621580
+Crossref7,20,Leveraging Decision-DNNF Compilation for Enumerating Disjoint Partial Models,https://doi.org/10.24963/kr.2024/48
+Crossref9,1,Minimal feedback vertex sets in directed split‐stars,https://doi.org/10.1002/net.20067
+Crossref9,2,Min-max theorems on feedback vertex sets,https://doi.org/10.5353/th_b4257711
+Crossref9,3,Minimum Feedback Arc and Vertex Sets of a Directed Graph,https://doi.org/10.1109/tct.1966.1082620
+Crossref9,4,Feedback Vertex Sets in (Directed) Graphs of Bounded Degeneracy or Treewidth,https://doi.org/10.37236/10914
+Crossref9,5,A Dynamic MaxSAT-based Approach to Directed Feedback Vertex Sets,https://doi.org/10.1137/1.9781611977561.ch4
+Crossref9,6,A distributed algorithm for finding minimal feedback vertex sets in directed split-stars,https://doi.org/10.1109/ispan.2004.1300477
+Crossref9,7,Supplemental Information 5: Our code for solving the feedback vertex set problem (Directed version).,https://doi.org/10.7717/peerj-cs.1245/supp-5
+Crossref9,8,Enumerating Minimum Feedback Vertex Sets in directed graphs with union-cat trees,https://doi.org/10.1051/ita/2024015
+Crossref9,9,Circuit-Aware d-DNNF Compilation,https://doi.org/10.24963/ijcai.2025/496
+Crossref9,10,COMPUTING MINIMUM DIRECTED FEEDBACK VERTEX SET IN O*(1.9977<sup>n</sup>),https://doi.org/10.1142/9789812770998_0010
+Crossref9,11,Total Graphic Topology on the Vertex Sets of Directed Graphs,https://doi.org/10.37394/232020.2024.4.3
+Crossref9,12,Feedback vertex sets in cubic multigraphs,https://doi.org/10.1016/j.disc.2015.05.029
+Crossref9,13,Analysis of Critical and Redundant Vertices in Controlling Directed Complex Networks Using Feedback Vertex Sets,https://doi.org/10.1089/cmb.2018.0019
+Crossref9,14,Minimal Feedback Vertex Sets in Honeycomb Networks,https://doi.org/10.12783/dtmse/ameme2020/35567
+Crossref9,15,On feedback vertex sets and nonseparating independent sets in cubic graphs,https://doi.org/10.1002/jgt.3190120311
+Crossref9,16,Feedback Sets and Vertex Orderings,https://doi.org/10.1007/978-1-84800-998-1_15
+Crossref9,17,Finding minimal feedback vertex sets,https://doi.org/10.1109/tcs.1982.1085196
+Crossref9,18,On Minimum Feedback Vertex Sets in Graphs,https://doi.org/10.1109/icnc.2012.81
+Crossref9,19,On cycle packings and feedback vertex sets,https://doi.org/10.55016/ojs/cdm.v9i2.62105
+Crossref9,20,Minimum weight feedback vertex sets in circle graphs,https://doi.org/10.1016/j.ipl.2007.12.003
+Crossref10,1,Turán number of two vertex-disjoint copies of cliques,https://doi.org/10.21136/cmj.2024.0461-23
+Crossref10,2,Turán number of four vertex-disjoint cliques,https://doi.org/10.1016/j.dam.2026.12.026
+Crossref10,3,Turán problems for vertex-disjoint cliques in multi-partite hypergraphs,https://doi.org/10.1016/j.disc.2020.112005
+Crossref10,4,On Generalized Turán Number of Two Disjoint Cliques,https://doi.org/10.1007/s00373-022-02518-7
+Crossref10,5,Generalized Turán results for disjoint cliques,https://doi.org/10.1016/j.disc.2024.114024
+Crossref10,6,The Turán number of vertex disjoint paths of lengths one and two,https://doi.org/10.1016/j.disc.2025.114764
+Crossref10,7,An Upper Bound on the Number of Edges of Graphs containing No r Vertex-Disjoint Odd Cycles,https://doi.org/10.28919/jmcs/3845
+Crossref10,8,Independence number and vertex-disjoint cycles,https://doi.org/10.1016/j.disc.2005.11.086
+Crossref10,9,The maximum number of cliques in graphs that avoid vertex-disjoint copies of path of length two,https://doi.org/10.1016/j.disc.2025.114859
+Crossref10,10,"The vertex (edge) independence number, vertex (edge) cover number and the least eigenvalue of a graph",https://doi.org/10.1016/j.laa.2010.04.009
+Crossref10,11,Vertex Covers by Edge Disjoint Cliques,https://doi.org/10.1007/s004930100017
+Crossref10,12,"Turán numbers of vertex-disjoint cliques in <mml:math xmlns:mml=""http://www.w3.org/1998/Math/MathML"" id=""mml1"" display=""inline"" overflow=""scroll"" altimg=""si1.gif""><mml:mi>r</mml:mi></mml:math>-partite graphs",https://doi.org/10.1016/j.disc.2017.09.016
+Crossref10,13,Extremal Graphs for the Union of Two Vertex-Disjoint Cliques,https://doi.org/10.1007/s00373-025-02914-9
+Crossref10,14,Tur&amp;aacute;n numbers of vertex-disjoint copies of cliques,https://doi.org/10.1360/ssm-2023-0295
+Crossref10,15,Planar Turán number of the disjoint union of cycles,https://doi.org/10.1016/j.dam.2023.09.021
+Crossref10,16,Stability of Generalized Turán Number for Linear Forests,https://doi.org/10.1007/s00373-024-02781-w
+Crossref10,17,On the number of edge disjoint cliques in graphs of given size,https://doi.org/10.1007/bf01205075
+Crossref10,18,The Basis Number of Connected Vertex-Disjoint Graphs,https://doi.org/10.54216/nif.040101
+Crossref10,19,Turán Number of Disjoint Triangles in 4-Partite Graphs,https://doi.org/10.37236/10148
+Crossref10,20,The Turán number of disjoint copies of paths,https://doi.org/10.1016/j.disc.2016.08.004
+Crossref11,1,On radially extremal digraphs,https://doi.org/10.21136/mb.1995.125895
+Crossref11,2,DIGRAPHS,https://doi.org/10.1016/b978-0-12-324245-7.50009-5
+Crossref11,3,Extremal Graph Theory,https://doi.org/10.1201/b14892-12
+Crossref11,4,Extremal Graph Theory,https://doi.org/10.1201/b19731-21
+Crossref11,5,"On radially extremal graphs and digraphs, a survey",https://doi.org/10.21136/mb.2000.125959
+Crossref11,6,Enumeration of self‐converse digraphs,https://doi.org/10.1112/s0025579300003910
+Crossref11,7,The number of functional digraphs,https://doi.org/10.1007/bf01342903
+Crossref11,8,Digraphs with real and gaussian spectra,https://doi.org/10.1016/0166-218x(80)90002-5
+Crossref11,9,"Extremal Laplacian energy of directed trees, unicyclic digraphs and bicyclic digraphs",https://doi.org/10.1016/j.amc.2019.124737
+Crossref11,10,Connectivity in digraphs,https://doi.org/10.1007/bfb0059429
+Crossref11,11,"On clique‐extremal (p,q)‐graphs",https://doi.org/10.1002/net.3230040408
+Crossref11,12,Extremal graph theory,https://doi.org/10.1201/9781003461289-9
+Crossref11,13,Extremal Bipartite Graphs with Given Parameters on the Resistance–Harary Index,https://doi.org/10.3390/sym11050615
+Crossref11,14,Extremal Graphs with Respect to Harary Index,https://doi.org/10.1007/978-3-662-45843-3_2
+Crossref11,15,Consistency in marked digraphs,https://doi.org/10.1016/0022-2496(78)90054-8
+Crossref11,16,Enumeration of Locally Restricted Digraphs,https://doi.org/10.4153/cjm-1966-085-5
+Crossref11,17,Extremal digraphs on Meyniel-type condition for hamiltonian cycles in balanced bipartite digraphs,https://doi.org/10.46298/dmtcs.5851
+Crossref11,18,Regular Digraphs Containing a Given Digraph,https://doi.org/10.4153/cmb-1984-020-0
+Crossref11,19,Extremal digraphs on Woodall‐type condition for Hamiltonian cycles in balanced bipartite digraphs,https://doi.org/10.1002/jgt.22649
+Crossref11,20,On signed digraphs with all cycles negative,https://doi.org/10.1016/0166-218x(85)90069-1
+Crossref12,1,Improving the Caro–Wei bound and applications to Turán stability,https://doi.org/10.1016/j.dam.2024.06.006
+Crossref12,2,Chromatic Turán problems and a new upper bound for the Turán density of $\mathcal{K}_4^-$,https://doi.org/10.46298/dmtcs.3437
+Crossref12,3,Singular Ramsey and Turán numbers,https://doi.org/10.20429/tag.2019.060101
+Crossref12,4,A note on a Caro–Wei bound for the bipartite independence number in graphs,https://doi.org/10.1016/j.disc.2020.112285
+Crossref12,5,Connected Turán number of trees,https://doi.org/10.26493/1855-3974.3109.e4b
+Crossref12,6,"Turán Graphs, Stability Number, and Fibonacci Index",https://doi.org/10.1007/978-3-540-85097-7_12
+Crossref12,7,Edge mappings of graphs: Turán type parameters,https://doi.org/10.1016/j.ejc.2025.104140
+Crossref12,8,A Caro–Wei Bound for Induced Linear Forests in Graphs,https://doi.org/10.1137/24m1650740
+Crossref12,9,A Turán Type Problem Concerning the Powers of the Degrees of a Graph,https://doi.org/10.37236/1525
+Crossref12,10,Improving Lyophilization and Long-Term Stability of Gold Nanostars for Photothermal Applications,https://doi.org/10.1021/acsanm.3c03953.s001
+Crossref12,11,Upper bound and stability of scaled pseudoinverses,https://doi.org/10.1007/s002110050170
+Crossref12,12,Stability Estimates for Triangle Counts under the Spectral Turán Condition,https://doi.org/10.12677/pm.2026.163063
+Crossref12,13,Graphs with constant links and induced Turán numbers,https://doi.org/10.1016/j.jcta.2026.106275
+Crossref12,14,Synergistic effect of graphite silicon and graphene networks improving lithium ion battery anode performance stability,https://doi.org/10.2139/ssrn.6756263
+Crossref12,15,Turán extremal graphs vs. signless Laplacian spectral Turán extremal graphs,https://doi.org/10.1016/j.laa.2026.10.001
+Crossref12,16,Hydrogen permeability and stability of BaCe0.85Tb0.05Zr0.1O3− asymmetric membranes,https://doi.org/10.1016/j.memsci.2015.04.035
+Crossref12,17,Strong Turán Stability,https://doi.org/10.37236/4717
+Crossref12,18,Improving the photostability of silk using a covalently-bound UV absorber,https://doi.org/10.1016/j.polymdegradstab.2015.09.007
+Crossref12,19,A Hypergraph Turán Problem with No Stability,https://doi.org/10.1007/s00493-021-4561-2
+Crossref12,20,Improving an Unstructured CFD Solver for Aeroacoustics Applications,https://doi.org/10.2514/6.2006-2473
+Crossref13,1,Feedback vertex sets of digraphs with bounded maximum degree,https://doi.org/10.1016/j.disc.2026.115390
+Crossref13,2,Bounding the feedback vertex number of digraphs in terms of vertex degrees,https://doi.org/10.1016/j.dam.2011.01.006
+Crossref13,3,Feedback Sets and Vertex Orderings,https://doi.org/10.1007/978-1-84800-998-1_15
+Crossref13,4,Small Feedback Vertex Sets in Planar Digraphs,https://doi.org/10.37236/6252
+Crossref13,5,On the number of independent and $k$-dominating sets in graphs with average vertex degree at most $k$,https://doi.org/10.4213/sm9870e
+Crossref13,6,"Improved Feedback Vertex Sets in Kautz Digraphs K (d, n)",https://doi.org/10.1109/cis.2014.79
+Crossref13,7,"Cyclic Structure, Vertex Degree and Number of Linear Vertices in Minimal Strong Digraphs",https://doi.org/10.3390/math12233657
+Crossref13,8,On the Vertex-Degree Based Invariants of Digraphs,https://doi.org/10.47443/dml.2021.s202
+Crossref13,9,Acyclic α-diperfect digraphs with stability number two,https://doi.org/10.1016/j.procs.2025.10.287
+Crossref13,10,Min-max theorems on feedback vertex sets,https://doi.org/10.5353/th_b4257711
+Crossref13,11,A low degree vertex elimination with high degree vertex selection heuristic for strongly connected dominating and absorbent sets in wireless Ad-Hoc networks. (c2011),https://doi.org/10.26756/th.2011.59
+Crossref13,12,Convex Sets in Acyclic Digraphs,https://doi.org/10.1007/s11083-009-9109-9
+Crossref13,13,H-coloring degree-bounded (acyclic) digraphs,https://doi.org/10.1016/j.tcs.2014.06.014
+Crossref13,14,Vertex-degree based topological indices of digraphs,https://doi.org/10.1016/j.dam.2021.02.024
+Crossref13,15,On the number of labeled acyclic digraphs,https://doi.org/10.1016/0012-365x(92)90155-9
+Crossref13,16,Vertex coloring acyclic digraphs and their corresponding hypergraphs,https://doi.org/10.1016/j.dam.2007.07.022
+Crossref13,17,Vertex degree sums for supereulerian bipartite digraphs,https://doi.org/10.1016/j.amc.2024.128755
+Crossref13,18,Line digraphs and coreflexive vertex sets,https://doi.org/10.1016/s0012-365x(98)00022-3
+Crossref13,19,Nearly acyclic digraphs,https://doi.org/10.21136/cmj.1983.101867
+Crossref13,20,Figure 14: Average node degree for different number of subscriptions.,https://doi.org/10.7717/peerjcs.538/fig-14
+arXiv0,1,A Note on Coloring Digraphs of Large Girth,https://arxiv.org/abs/2004.01925v1
+arXiv0,2,Improved lower bounds for the maximum order of an induced acyclic subgraph,https://arxiv.org/abs/2511.02819v3
+arXiv1,1,Bounding the Feedback Vertex Number of Digraphs in Terms of Vertex Degrees,https://arxiv.org/abs/1101.1291v2
+arXiv1,2,Not All Degree Constraints Are Created Equal when Computing Spanning Trees,https://arxiv.org/abs/2608.25530v1
+arXiv1,3,Parameterized Complexity of Path Set Packing,https://arxiv.org/abs/2209.08757v3
+arXiv1,4,Parameterized Complexity of Fair Many-to-One Matchings,https://arxiv.org/abs/2411.18367v1
+arXiv1,5,Defective and Clustered Colouring of Graphs with Given Girth,https://arxiv.org/abs/2404.14940v2
+arXiv1,6,Length-Bounded Cuts: Proper Interval Graphs and Structural Parameters,https://arxiv.org/abs/1910.03409v1
+arXiv1,7,On the Budgeted Maximum Monitoring Edge-Geodetic Set,https://arxiv.org/abs/2612.31946v1
+arXiv1,8,Structural Parameterizations of the Biclique-Free Vertex Deletion Problem,https://arxiv.org/abs/2308.00501v3
+arXiv1,9,Graph Irregularity via Edge Deletions,https://arxiv.org/abs/2511.14514v1
+arXiv2,1,The typical structure of oriented graphs and digraphs with forbidden blow-up of transitive tournaments,https://arxiv.org/abs/2603.18565v2
+arXiv2,2,The typical structure of oriented graphs and digraphs with forbidden blow-up of transitive tournaments,https://arxiv.org/abs/2605.18458v2
+arXiv2,3,$L_2$ Turán Problems for Small Tournaments and Stability,https://arxiv.org/abs/2609.05042v1
+arXiv2,4,On the structure of oriented graphs and digraphs with forbidden tournaments or cycles,https://arxiv.org/abs/1404.6178v2
+arXiv2,5,Turán-type and tiling problems in oriented graphs,https://arxiv.org/abs/2603.21971v1
+arXiv3,1,Improving the Caro-Wei bound and applications to Turán stability,https://arxiv.org/abs/2407.17363v1
+arXiv4,1,Approximating Queries on Probabilistic Graphs,https://arxiv.org/abs/2309.13287v8
+arXiv5,1,New Compilation Lower Bounds for Lineages,https://arxiv.org/abs/2612.18629v1
+arXiv5,2,Tractable Lineages on Treelike Instances: Limits and Extensions,https://arxiv.org/abs/1604.02761v2
+arXiv5,3,Model Counting of Query Expressions: Limitations of Propositional Methods,https://arxiv.org/abs/1312.4125v1
+arXiv5,4,Conjunctive Queries on Probabilistic Graphs: Combined Complexity,https://arxiv.org/abs/1703.03201v2
+arXiv6,1,Acyclic sets and colorings in digraphs under restrictions on degrees and cycle lengths,https://arxiv.org/abs/2603.02947v1
+arXiv6,2,Planar digraphs without large acyclic sets,https://arxiv.org/abs/1504.06726v2
+arXiv6,3,Two results on the digraph chromatic number,https://arxiv.org/abs/1110.4898v1
+arXiv6,4,Distant digraph domination,https://arxiv.org/abs/2409.05039v1
+arXiv6,5,Acyclic Subgraphs of Planar Digraphs,https://arxiv.org/abs/1407.8045v1
+arXiv6,6,An analogue of Reed's conjecture for digraphs,https://arxiv.org/abs/2407.05827v5
+arXiv6,7,"Elections, Fractional Dichromatic Number and Domination in Tournaments and Digraphs",https://arxiv.org/abs/2609.35186v2
+arXiv6,8,Acyclic coloring of special digraphs,https://arxiv.org/abs/2006.13911v3
+arXiv6,9,Stable Set Reconfiguration in Dense Digraphs,https://arxiv.org/abs/2610.32402v1
+arXiv6,10,Orientations of graphs with uncountable chromatic number,https://arxiv.org/abs/1608.06981v3
+arXiv6,11,Topological Interference Management with Decoded Message Passing,https://arxiv.org/abs/1702.08079v1

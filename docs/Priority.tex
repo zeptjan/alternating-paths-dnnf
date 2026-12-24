@@ -1,0 +1,84 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[top=24mm,bottom=24mm,left=23mm,right=23mm,headheight=15pt]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,microtype,amsmath,amssymb,booktabs,tabularx,tikz,fancyhdr}
+\usetikzlibrary{arrows.meta}
+\definecolor{ink}{HTML}{182E46}
+\definecolor{sea}{HTML}{006961}
+\definecolor{rust}{HTML}{A33F23}
+\usepackage[colorlinks=true,urlcolor=sea,linkcolor=sea,pdftitle={Paper V literature and priority review}]{hyperref}
+\pagestyle{fancy}\fancyhf{}
+\lhead{\sffamily\small\color{sea}\bfseries RESEARCH DECISION}
+\rhead{\sffamily\small\color{ink} PAPER V / REVISION 3}
+\lfoot{\sffamily\small\color{ink}Literature assessment \quad / \quad For independent review}
+\rfoot{\small\sffamily\thepage}
+\setlength{\parskip}{5pt}\setlength{\parindent}{0pt}
+\newcommand{\parthead}[2]{\clearpage\pdfbookmark[1]{#2}{page#1}{\sffamily\bfseries\color{ink}\LARGE #1\quad #2\par}\medskip}
+\newcommand{\sub}[1]{\par\medskip{\sffamily\bfseries\large\color{sea}#1}\par}
+\newcommand{\key}[1]{\textbf{\color{ink}#1}}
+\newcommand{\arc}[1]{\xrightarrow{#1}}
+\newcommand{\NP}{\mathsf{NP}}
+\newcommand{\PC}{\mathsf P}
+\newcommand{\score}{\operatorname{score}}
+\newcommand{\alt}{\operatorname{alt}}
+\newcommand{\qed}{\hfill$\square$}
+\renewcommand{\arraystretch}{1.18}
+\begin{document}
+{\sffamily\bfseries\color{ink}\fontsize{23}{27}\selectfont Paper V\\Literature and priority review\par}
+\medskip
+\key{Recommendation.} Keep the stability theorem in Paper V. Section 8 gives the full graph argument and Section 9 applies it to the number of relevant arc variables. The combined draft is ready for independent review. Priority remains open.
+
+\sub{1\quad What can be claimed}
+\key{Classical.} The extremal arc count at fixed induced acyclic order and its balanced clique equality case follow from directed Turán theory. In particular, at $M\le2N$, $2N=3k$ characterises unions of isolated bidirected triangles. Credit Brown and Harary, via the precise modern statement on page 2.
+
+\key{Sharp stability.} With $q$ isolated bidirected triangle components and maximum acyclic order $\alpha$, Theorem 3 proves
+\[
+    14\alpha + 2M + q \ge 9N .
+\]
+The important information lies in a uniform, sharp estimate on the number of vertices outside \emph{exact components}, including the unused-arc correction and the complete equality list. The result applies at every density. Where $2\alpha\le N\le3\alpha$, it allows at most six extra exceptional vertices for each arc above the directed Turán minimum. The joined-pair examples attain that rate.
+
+\key{Representation results.} Present the lower-bound construction, exact feedback packing and the linear-density law. Attribute the graph-CNF lower bound and cite prior graph-query lineage transfers. State the scope of the all-optional upper bound at the point of use. Keep the general intermediate regime open.
+
+\sub{How to review the combined paper}
+Readers interested in the graph result can begin with Section 8. The proof, equality examples and comparison with directed Turán theory are self-contained. Section 11 identifies the Lean declarations. Check the role of the extra term $6L$ and the equality examples at fixed deficits with the order free.
+
+For the representation results, check the exact feedback minimum in Section 4 and the passage from a structural bound to a bound on arc variables in Section 9. The latter is where the two arguments meet. The graph proof applies at arbitrary density, while the application assumes fewer than $2N$ arcs. The formal proof of the graph inequality does not certify the circuit bounds.
+
+\parthead{2}{Closest graph-theory results}
+\key{Directed Turán theory.} W. G. Brown and F. Harary, \emph{Extremal digraphs} (1970), pp.~135--198, was checked through \href{https://arxiv.org/abs/1404.6178v2}{Kühn, Osthus, Townsend and Zhao}, Lemma 4.1, its preceding attribution and reference 12. At weight two their unique extremizer for excluding a transitive tournament of order $\alpha+1$ is the balanced complete $\alpha$-partite digraph, reciprocal between parts. Arc complementation gives disjoint balanced bidirected cliques. The original 1970 text was not inspected directly.
+
+Their Lemma 4.3 fixes the forbidden order before choosing an error parameter and order threshold. It controls edits on the $N^2$ scale. \href{https://arxiv.org/abs/2603.18565v2}{Liu, Theorem 4.1}, also fixes the parameters of the forbidden blow-up. Here $\alpha$ can grow linearly with $N$, and a single arc can affect six vertices. These quantifiers do not yield the stated sharp constant directly.
+
+\key{Acyclic-set degree bounds.} \href{https://arxiv.org/abs/1101.1291v2}{Gruber, Theorem 4 and Corollary 5}, and \href{https://arxiv.org/abs/1711.06293v1}{Akbari et al., Theorem 2}, give the one-sided and two-sided degree estimates. A diagnostic example is the bidirected cycle on six vertices. Both basic degree sums give two. Here $M=12$ and $q=0$, so the component theorem requires $\alpha\ge30/14$, hence at least three. The example separates the raw estimates, without ruling out refinements.
+
+\href{https://doi.org/10.7151/dmgt.2642}{Asgarli, Falkenhagen and Hoshi, Theorems 2.2 and 5.1}, give neighbourhood and variance improvements. Their equations (1.2)--(1.3) clarify the older two-sided selection rule. I found no explicit sharp component statement there. Whether another short derivation exists from their refinements remains worth checking.
+
+\key{Different restrictions.} \href{https://arxiv.org/abs/2512.01676v1}{Ai et al., Theorems 2.4 and 3.3}, impose maximum total degree. For connected graphs of maximum degree four outside bidirected odd cycles their half-order feedback bound can be stronger. Our arc cap bounds the average and permits large individual degrees. \href{https://arxiv.org/abs/2603.02947v1}{Harutyunyan, McDiarmid and Puig i Surroca} study acyclic sets with degree and cycle-length restrictions. \href{https://arxiv.org/abs/2407.17363v1}{Kelly and Postle, Theorems 1.1 and 1.4}, concern undirected local stability and independence. The mixed orientation of the extremal joined pair matters here.
+
+\sub{The distinction to preserve}
+An earlier linear estimate can coexist with a sharp improvement. Do not claim the first stability estimate, the first acyclic-set degree bound, or the discovery of the extremal clique unions. The coefficient, exact component objective and all equality cases should be compared together.
+
+\parthead{3}{Representation and search record}
+\key{Imported tools.} \href{https://arxiv.org/abs/1411.1995v3}{Bova et al., version 3, Theorem 4}, establish the uniform exponential DNNF lower bound for graph CNFs of bounded-degree expanders. Their definition uses wires. The revised paper supplies the all-orders existence argument and uses the cited theorem directly.
+
+\key{Closest graph-query transfer.} \href{https://lmcs.episciences.org/17113/pdf}{Amarilli et al., Proposition 5.1}, already use hard monotone 2-CNFs for exponential DNNF lower bounds on graph-query provenance. Their statement varies both the labelled one-way path query and the instance. Paper V fixes the alternating transition rule and focuses on simple paths between a given pair, with the feedback minimum prescribed. The transfer strategy itself has precedent.
+
+\key{Nearby circuit separation.} \href{https://arxiv.org/abs/2612.18629v1}{Mengel and Vinall-Smeeth, Theorem B.1}, study deterministic DNNF for ordinary connectivity on DAGs of depth three. Deterministic OR imposes a separate restriction. That lower bound alone does not imply a lower bound for the unrestricted OR gates in Paper V.
+
+\sub{Search method and limits}
+The supplement records 30 completed queries and two unsuccessful Crossref queries. The initial OpenAlex searches used a limit of 35 results per query. A follow-up batch stalled and was stopped. Crossref bibliographic queries used a limit of 20. The arXiv queries used a limit of 40. The files \texttt{search/queries.csv} and \texttt{search/results.csv} preserve the successful result lists and identify failed Crossref requests.
+
+\begin{center}
+\begin{tabular}{@{}lrr@{}}
+\toprule
+Index & Completed queries & Returned records\\\midrule
+OpenAlex & 10 & 155\\
+Crossref & 12 & 240\\
+arXiv & 8 & 33\\\midrule
+Total & 30 & 428\\\bottomrule
+\end{tabular}
+\end{center}
+Records include duplicates and irrelevant hits. The counts measure retrieval. Only the closest texts and selected statements were inspected. The search used English queries and accessible sources. It did not include a systematic MathSciNet or zbMATH review, exhaustive citation chaining or a direct reading of Brown and Harary. Database updates may change the returned lists.
+
+\key{Priority verdict.} I found no exact statement of the corrected inequality, its complete equality classification or the combined fixed-rule feedback construction in the sources checked. This supports further review. A specialist should independently check equivalents in complement language, including bounds on $q$ of the form $q\ge 9N-14\alpha-2M$, before any first-in-the-literature claim.
+\end{document}

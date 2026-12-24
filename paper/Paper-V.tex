@@ -1,0 +1,399 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[top=24mm,bottom=24mm,left=23mm,right=23mm,headheight=15pt]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,microtype,amsmath,amssymb,booktabs,tabularx,tikz,fancyhdr}
+\usetikzlibrary{arrows.meta}
+\definecolor{ink}{HTML}{182E46}
+\definecolor{sea}{HTML}{006961}
+\definecolor{rust}{HTML}{A33F23}
+\usepackage[colorlinks=true,urlcolor=sea,linkcolor=sea,pdfauthor={zeptjan},pdftitle={DNNF size for alternating simple paths at exact feedback number}]{hyperref}
+\pagestyle{fancy}\fancyhf{}
+\lhead{\sffamily\small\color{sea}\bfseries PAPER V\quad / \quad REVISION 3}
+\rhead{\sffamily\small\color{ink} ALTERNATING SIMPLE PATHS}
+\lfoot{\sffamily\small\color{ink}Research draft \quad / \quad For independent review}
+\rfoot{\small\sffamily\thepage}
+\setlength{\parskip}{5pt}\setlength{\parindent}{0pt}
+\newcommand{\parthead}[2]{\clearpage\pdfbookmark[1]{#1  #2}{page#1}{\sffamily\bfseries\color{ink}\LARGE #1\quad #2\par}\medskip}
+\newcommand{\sub}[1]{\par\medskip{\sffamily\bfseries\large\color{sea}#1}\par}
+\newcommand{\key}[1]{\textbf{\color{ink}#1}}
+\newcommand{\arc}[1]{\xrightarrow{#1}}
+\newcommand{\NP}{\mathsf{NP}}
+\newcommand{\PC}{\mathsf P}
+\newcommand{\score}{\operatorname{score}}
+\newcommand{\alt}{\operatorname{alt}}
+\newcommand{\qed}{\hfill$\square$}
+\renewcommand{\arraystretch}{1.18}
+\begin{document}
+\pdfbookmark[1]{Results}{p1}
+{\sffamily\bfseries\color{ink}\fontsize{23}{27}\selectfont DNNF size for alternating simple paths\\at exact feedback number\par}
+\medskip
+{\sffamily\color{sea}\bfseries zeptjan\quad\textnormal{24 December 2026\quad / \quad \href{https://github.com/zeptjan/alternating-paths-dnnf}{Source and verification}\quad / \quad \href{https://creativecommons.org/licenses/by/4.0/}{CC BY 4.0}}}\par
+\medskip
+\key{Abstract.} We study the Boolean function that records whether a fixed pair of terminals is joined by a simple directed path whose colours alternate. Grouping the variables of a graph CNF into blocks yields a sparse family whose decomposable representations require $(N/k)^{\Omega(k)}$ wires for $N/k$ sufficiently large. Here $k$ is the exact directed feedback vertex number. At linear feedback density the worst logarithmic size is proportional to $2N-3k$. The upper bound follows from a sharp stability inequality for induced acyclic sets. We classify every equality case, including those above the host arc cap.
+
+\sub{1\quad Model and results}
+A full host is a loopless digraph with $N\ge2$ vertices, $M<2N$ arcs, no parallel arcs and distinct terminals $s,t$. Opposite arcs are permitted. Each arc has colour zero or one. Each optional arc has a distinct Boolean presence bit. Fixed arcs are always present. The \emph{lineage} is one when a directed $s$--$t$ path exists with distinct vertices and different colours on consecutive arcs.
+
+Let $k$ be the least number of vertices meeting every directed cycle of the full host, with colours ignored. A digon counts as a cycle. Disconnected components and isolated vertices are allowed. A DNNF is a negation-normal-form circuit over constants and signed literals. At each AND, the variable sets of its inputs are pairwise disjoint. OR gates are unrestricted. Size counts wires. Let $W(N,k)$ be the largest minimum size among the indicated hosts. All logs are base two.
+
+\key{Theorem 1.} There are absolute constants $\beta>0$ and $R_0\ge2$ such that
+\[
+ W(N,k)\ge (N/k)^{\beta k}\qquad(k\ge1,\ N\ge R_0k).
+\]
+The witnesses keep feedback number $k$ at every setting of the designated input bits. They can have both indegree and outdegree at most two. In particular $k=\lfloor\log N\rfloor$ gives $N^{\Omega(\log N)}$ at every sufficiently large order.
+
+\key{Theorem 2.} For fixed $0<\varepsilon<2/3$ and all feasible $k\ge\varepsilon N$,
+\[
+ \boxed{\log(2+W(N,k))=\Theta_\varepsilon(2N-3k).}
+\]
+The result persists with both directed degrees at most two. For the upper bound, \hyperlink{stability}{Theorem 3} bounds the number of vertices outside isolated bidirected triangles. Section 9 uses this to bound the number of relevant bits. Disjoint padding gives the lower bound.
+
+\key{Construction limit.} Even with a fresh bit for every arc, the block hosts of Section 2 have worst log-size $\Theta(g\log(N/g))$ as $N/g$ grows, where $g$ counts blocks. Section 4 specifies when $g=k$. The corresponding general intermediate-density question remains open here.
+
+\key{Reading guide.} Sections 2--7 prove Theorem 1 and analyse the construction. The graph argument in \hyperlink{stability}{Section 8} can be read independently. \hyperlink{density}{Section 9} combines it with Theorem 1 to prove Theorem 2.
+\parthead{2}{Full block masks}
+Partition the vertices of a nonempty simple undirected graph $G$ into nonempty blocks $J_1,\ldots,J_g$ of size at most $h$. Write $m=|V(G)|$. Number the variables, and choose orders for the variable checks and the edges. Make distinct junctions $A_0,\ldots,A_g$ and $B_0,\ldots,B_q$ with $q=m+|E(G)|$. Add fresh endpoints $s,t$. Each link below has a new private interior vertex. A left link has colours $10$, a right link $01$. The three other arcs are
+\[
+                  s\arc0 A_0,\qquad A_g\arc1 B_0,\qquad B_q\arc0 t .
+\]
+
+\sub{Right side. One check between successive B vertices}
+The first $m$ checks are for variables and the others for edges. A branch labelled $(i,b)$ uses a list of shared vertices called tokens. Create one token for every mask $z:J_j\to\{0,1\}$ with $z(i)=b$, where $i\in J_j$. A token is indexed by the check, its branch and $z$. Even two checks of the same variable have separate tokens. Fix any order of masks on each branch. Join the endpoints of the check through its ordered list by right links.
+
+\begin{center}
+\begin{tabularx}{\linewidth}{lXX}\toprule
+Check & First branch & Second branch\\\midrule
+Variable $i$ & Token branch $(i,1)$ & One right link. Its first arc is present iff $x_i=1$.\\
+Edge $uv$ & Token branch $(u,0)$ & Token branch $(v,0)$.\\\bottomrule
+\end{tabularx}
+\end{center}
+There are exactly $m$ optional arcs. Every other arc is fixed, including the second arc in each optional link. Its private interior has no alternative entrance.
+
+\sub{Left side. One choice between successive A vertices}
+For each mask $z$ of $J_j$, create a lane from $A_{j-1}$ to $A_j$. Include precisely the tokens of branches testing variables in $J_j$ that carry mask $z$. Order them by check number and then by branch number. Join consecutive positions, including endpoints, by left links. An empty lane is a single left link. Multiple empty lanes would still have private interiors.
+
+\begin{center}
+\begin{tikzpicture}[>=Stealth,thick,scale=.94]
+\foreach \i/\a in {0/{$A_{j-1}$},6/{$A_j$}}{\node[draw=ink,circle,minimum size=9mm] (n\i) at (\i,0) {\a};}
+\foreach \y/\lab in {1/00,.34/01,-.34/10,-1/11}{
+\draw[->,sea] (n0) -- (1.4,\y) -- (4.6,\y) -- (n6);
+\node[fill=white,text=ink,font=\small\ttfamily] at (3,\y){\lab};}
+\node[right,align=left,font=\small] at (7,0){One block of two variables\\gives four lanes. Each lane\\follows the check order.};
+\end{tikzpicture}
+\end{center}
+A token is one actual vertex on exactly one left lane and one right branch. All link interiors are distinct even if endpoints agree. Thus no loop or parallel arc is created.
+
+\parthead{3}{The graph-CNF identity}
+Let $F_G(x)=\bigwedge_{uv\in E(G)}(x_u\vee x_v)$. We prove that the lineage of this host equals $F_G$.
+
+\sub{A simple path cannot change tracks at a token}
+After the first arc the arrival colour is 0. A left link begins with 1 and ends in 0. A right link begins with 0 and ends in 1. At a token reached from the left the right exit is forbidden. At a token reached from the right the left exit is forbidden. Private interiors have only one continuation. Consequently a successful path uses exactly one whole lane per block, crosses the bridge, then uses one whole branch per check. The final 0 is legal. Each portion is separately simple, and the only possible repetition between the portions is a common token.
+
+\sub{What the tokens enforce}
+Let $y_i$ be the bit in the chosen mask of the block containing $i$. The branch $(i,b)$ is free of chosen left tokens exactly when $y_i\ne b$. Indeed the chosen mask is the only mask from that block used on the left. It contributes a token on this branch exactly when its $i$th bit equals $b$.
+
+The variable check can be passed if and only if $y_i=0$ or $x_i=1$. The edge check for $uv$ can be passed if and only if $y_u=1$ or $y_v=1$. Different checks never reuse tokens. The exact condition is therefore
+\[
+           \exists y\quad y\le x\ \text{coordinatewise}\quad\text{and}\quad F_G(y)=1 .
+\]
+This implies $F_G(x)=1$ by monotonicity. Conversely take $y=x$, choose its restriction on every block, and use a free branch at each check. This constructs a legal simple path. The walk version is always true since a walk may use only token branches and revisit tokens.
+
+\sub{Counting paths}
+Let $X$ be the enabled variables. For every cover $Y\subseteq X$ there are two choices for each unary check in $X\setminus Y$ and each edge induced by $Y$. Every other choice is forced. The number of paths is therefore
+\[
+ \sum_{\substack{Y\subseteq X\\Y\text{ covers }G}} 2^{|X\setminus Y|+|E(G[Y])|}.
+\]
+This multiplicity is compatible with unrestricted OR gates.
+
+\sub{Acyclicity after deleting $g$ vertices}
+Delete $A_1,\ldots,A_g$ in the full template. Temporarily suppress intact links. Put $s,A_0$ first. List $B_0$, the tokens of check 1 by branch and then branch order of masks, $B_1$, and so on until $B_q,t$. Every surviving right link goes forward. So does every left link, since a lane has at most one token per branch and uses the same check and branch order. This covers edges internal to a block as well. The bridge is gone. Restore intact link interiors between their endpoints. An interior with an endpoint removed has indegree or outdegree zero and cannot lie on a cycle. This is a feedback set even for walks ignoring colours. \qed
+
+\parthead{4}{Certifying the exact minimum}
+Take $g$ blocks of at least two variables each. Name two variables of block $i$ by $u_i,v_i$. Put these variable checks first, in order
+\[
+   u_g,v_g,\ u_{g-1},v_{g-1},\ \ldots,\ u_1,v_1 .
+\]
+Follow them by all other unary checks and then the edge checks. Leave the mask order on each token branch arbitrary. Write $U_i$ for the token of the $u_i$ check indexed by the mask whose only 1 is at $u_i$. Define $V_i$ similarly using $v_i$. Each is the first token of its own left lane, since all other unary tests on that lane have bit zero.
+
+\key{Cycle at $A_g$.} Take the bridge to $B_0$, then follow the token branch of the $u_g$ check up to $U_g$. Change to its left lane and follow that lane to $A_g$.
+
+\key{Cycle at $A_i$ for $1\le i<g$.} Follow the left lane from $A_i$ to $V_{i+1}$. Finish the token branch of the $v_{i+1}$ check, then follow the token branch of the very next check $u_i$ up to $U_i$. Finish the corresponding left lane to $A_i$.
+
+These are cycles in the underlying digraph. Track changes need not obey the colour rule. Every right portion uses a distinct interval of the unary checks, with no shared junction. Every left portion uses a distinct block and mask combination. The initial left portions end at their first token. After its first token each returning lane visits only edge checks. It cannot meet a right portion there. Private subdivision vertices cause no further intersections. This proves the existence of $g$ vertex-disjoint directed cycles using fixed arcs only.
+
+Conversely deleting $A_1,\ldots,A_g$ breaks all cycles even when all optional arcs are installed, by the common check order with the right branch order breaking ties. Thus the minimum is $g$ throughout. This last assertion keeps the original distinction between fixed and optional arcs. If \emph{all} arcs become optional the empty setting is acyclic.
+
+\sub{Why the order matters}
+For blocks $\{1,2\},\{3,4\}$ with sole edge $34$, take the ascending unary order $1,2,3,4$. Now $A_2$ alone suffices. In the order from Section 3 put $A_1$ between the second and third checks. Block one has no edge tokens. Every surviving link goes forward. A cycle through the bridge remains in the original graph by following the right track to the singleton token for variable 3 and then the left lane to $A_2$. This host has 65 vertices and 87 arcs, with $g=2$ and $k=1$.
+
+\sub{Exact size}
+Put $r=|E(G)|$, $P=\sum_j 2^{|J_j|}$ and $j(i)$ for the block containing $i$. The token count is
+\[
+ T=\sum_i(1+\deg_G(i))\,2^{|J_{j(i)}|-1}.
+\]
+There are $T+P$ left links and $T+2q$ right links. Each contributes one private vertex. Before adding isolated vertices the order and arc count are
+\[
+ N_0=3T+P+g+3q+4,\qquad M=4T+2P+4q+3<2N_0 .
+\]
+The fixed terms count the junctions, terminals, entry, bridge and exit. All optional arcs count towards $M$.
+
+\parthead{5}{Uniform lower bounds}
+\sub{An expander at each order}
+For each $m\ge2$ choose twelve independent uniform permutations of $[m]$. Join each vertex to each image in a simple undirected graph, discarding loops and duplicates. Maximum degree is at most 24. If some $S$ of size $1\le s\le m/2$ has fewer than $s/4$ external neighbours, all twelve images lie in $S\cup T$ for some external $T$ of size $\lfloor s/4\rfloor$. For fixed $S,T$ the probability is at most $(5s/(4m))^{12s}$ by sampling without replacement. The union bound at size $s$, with $x=s/m$, gives
+\[
+ \binom ms\binom m{\lfloor s/4\rfloor}(5x/4)^{12s}
+ \le\left[\frac ex\left(\frac{4e}x\right)^{1/4}
+                    \left(\frac{5x}4\right)^{12}\right]^s .
+\]
+Here $(em/t)^t$ is increasing for $0<t\le m$ and tends to one at zero. The bracket increases with $x$ and is below $0.042$ at $1/2$. Summing the geometric bound gives less than one. Hence an expander with this neighbourhood guarantee exists at every required order. It is connected since a smallest component of any disconnected graph violates the guarantee.
+
+\sub{An imported circuit lower bound}
+By Bova, Capelli, Mengel and Slivovsky [1, Theorem 4], bounded-degree expanders with fixed positive expansion have graph CNFs requiring at least $2^{\gamma m}$ DNNF wires for some fixed $\gamma>0$ and all sufficiently large $m$. Their size measure counts wires, and the CNF has linear size by connectivity and bounded degree. Theorem 4 applies to each expander above. The graph-CNF identity imports this lower bound without identifying any distinct circuit inputs.
+
+\sub{Proof of Theorem 1}
+Set $R=N/k$. Use $g=k$ blocks of width $h=\lfloor(\log R)/2\rfloor$ and choose the graph on $m=kh$ vertices. For sufficiently large $R$, $h\ge2$ and $h\ge(\log R)/4$. We have $r\le12m$, $T=(m+2r)2^{h-1}$ and $P=k2^h$. Section 4 gives
+\[
+ N_0\le84kh2^h,\qquad N_0/N\le84h/\sqrt R.
+\]
+An absolute threshold ensures $N_0\le N$ and $m$ large enough for [1]. Use the prescribed packing order, then pad with isolated vertices. Neither the lineage nor the exact feedback number changes. The wire lower bound is
+\[
+ 2^{\gamma m}\ge (N/k)^{(\gamma/4)k}.
+\]
+This proves the unrestricted-degree assertion. Section 7 controls both directed degrees. \qed
+
+\parthead{6}{Capacity of the block construction}
+The parameters in this section refer to the original full set of masks and token incidences. Let $g$ be the number of blocks, $t_i$ their widths and $m=\sum_i t_i$. Write $R=N/g$ and let $H$ be the greatest nonnegative integer satisfying $gH2^H\le N$.
+
+\sub{Unequal widths}
+Unary checks use $t_i2^{t_i-1}$ tokens in block $i$. By the vertex count, $N\ge\sum_i t_i 2^{t_i}$. For integers $h\ge1$ and $t\ge0$,
+\[
+ (t+1-h)h2^h\le t2^t .
+\]
+For $t<h$ the left side is nonpositive. Otherwise use $2^{t-h}\ge t-h+1$ and $t\ge h$. Summing with $h=H+1$ shows that $m\ge g(H+1)$ would contradict maximality of $H$. Conversely, when $H\ge9$, uniform width $h=H-7$ fits, since $84gh2^h\le gH2^H$. Thus the maximum $m$ lies between $g(H-7)$ and $g(H+1)$.
+
+For $J=\log R\ge8$, $\lfloor J-\log J\rfloor$ is feasible and at least $J/2$. From $H+\log H\le J$ we obtain $H\le J-\log J+1$. Consequently the maximum number of source variables is $g(\log R-\log\log R+O(1))$. This estimate counts source variables regardless of which host arcs are optional.
+
+\sub{Every arc may have its own input}
+The designated bypass convention permits a minterm DNNF with at most $(m+1)2^m$ wires. A different argument applies when each arc has a fresh input. Fix the entire vector $y$ of masks. Let $C_y$ be the conjunction of the bits on the selected left lanes, entry, bridge and exit. Let $\mathcal B_j(y)$ contain the branches of check $j$ whose tokens avoid the selected left tokens. With $z_a$ the bit for arc $a$, the lineage is
+\[
+ \bigvee_{y\in\{0,1\}^m}
+ \left(C_y\ \land\ \bigwedge_{j=1}^{q}
+        \bigvee_{P\in\mathcal B_j(y)}\ \bigwedge_{a\in P}z_a\right).
+\]
+Fixed arcs contribute true and an empty disjunction is false. Section 3 proves the equivalence. Each branch uses distinct arcs. Different checks use pairwise disjoint arcs, also disjoint from the common route for that $y$. Thus every AND is decomposable. The unrestricted outer OR permits overlap. Size is $O((M+1)2^m)$ wires.
+
+Since $\log N=\log g+\log R$, log-size is $O(g\log R)$ for growing $R$. Setting the extra inputs to one recovers the hard family and preserves decomposability, so this order is tight in the worst case. Only the full host retains $k=g$ when every arc is optional.
+
+\parthead{7}{Bounded degree and related variants}
+\sub{Reducing the degree without losing the packing}
+Only the $A$ junctions can have indegree or outdegree above two. Replace each outgoing fan of $p>2$ arcs to private lane interiors by a full binary tree rooted at the junction, with the old interiors as leaves. Direct it outward and keep the arc into each leaf colour 1. Replace each edge between branching vertices by a two-arc link of colours $10$ through a new vertex. For an incoming fan direct the tree inward, retain colour 0 from each old interior and again use $10$ in travel order between branching vertices.
+
+Each new branching vertex receives colour 0 and sends 1. Even a lane with no tokens still has its private interior. No designated bit changes. The $p-2$ extra branching vertices and $p-2$ extra subdivision vertices increase vertex and arc counts by the same $2(p-2)$. The overhead is at most $4P$ across all fans, preserving strict sparsity. The threshold in Theorem 1 can absorb this term.
+
+A successful traversal projects to an old lane choice. Conversely a selected lane determines unique routes in the two trees. Re-entering the same fan on an accepting path would require repeating its junction. The original packing uses distinct junctions, so its cycles lift disjointly. After removing the original $A_1,\ldots,A_g$, the corresponding incoming trees terminate and outgoing trees have no entrance. Any surviving cycle would project to a closed walk of positive length in the old acyclic remainder. Thus the minimum remains $g$, and Theorem 1 holds with both degree bounds.
+
+\sub{Other fixed transition patterns}
+A transition pattern permits specified consecutive colours. Suppose $a,b$ each lie on positive closed colour walks, there is a positive colour walk from $a$ to $b$, and the turn $ab$ is absent. The two colours may coincide. Choose a word $L$ following $a$ round its closed walk back to $a$. Choose $D'$ starting at $b$ and ending just before the return to $b$. Let $J$ be the nonempty interior of the chosen walk from $a$ to $b$.
+
+Use entry $a$, exit $b$, bridge word $J$ and link words $LL$ and $D'D'$ with private interiors. Only the first arc of each bypass is optional. The forbidden turn prevents a switch from the left to the right track at a token. A switch from right to left could be legal, but finishing would require reaching the already visited last left junction again. The path must be simple. Thus the mask identity and the cycle packing persist. Any severed bridge suffix after deletion has no return. Link lengths increase the order by a pattern-dependent constant factor, and subdivision preserves the strict arc budget.
+
+\key{Scope.} The degree construction above is for the two-colour pattern. The last argument gives a lower-bound extension separately. No simultaneous extension of all degree and pattern restrictions is required.
+
+\parthead{8}{Sharp stability for induced acyclic sets}\hypertarget{stability}{}
+Why does the worst representation size fall as the feedback number approaches $2N/3$? A sparse host near that limit consists almost entirely of isolated bidirected triangles. A path between fixed terminals can use at most one such component. We first quantify this structural restriction for arbitrary digraphs, then return to the coloured host in \hyperlink{density}{Section 9}.
+
+\sub{Notation and statement}
+Let $G$ be a finite loopless digraph with no parallel arcs. Opposite arcs are allowed and form a directed cycle. Let $\alpha$ be the maximum order of an induced acyclic subgraph. Write $N=|V(G)|$, $M=|A(G)|$ and $k=N-\alpha$ for the minimum directed feedback vertex number. A bidirected triangle has all six arcs. Let $q$ count such triangles that are entire weak components. Define
+\[
+ B=N-3q,\qquad D=3\alpha-N=2N-3k,\qquad L=2N-M.
+\]
+\key{Theorem 3 (sharp stability).} For every such $G$,
+\[
+ \boxed{14\alpha+2M+q\ \ge\ 9N}\qquad\text{or equivalently}\qquad
+ \boxed{B+6L\ \le\ 14D}.
+\]
+Equality holds precisely for disjoint unions of the three component types below, including the empty union. A solid edge represents both arcs. An arrow represents one arc.
+\begin{center}
+\begin{tikzpicture}[scale=.93,thick,>=Stealth]
+\foreach \x in {0,6.1,8.65}{
+  \draw[sea,line width=1.2pt] (\x,0)--++(1.45,0)--++(-.725,1.15)--cycle;
+  \foreach \u/\v in {0/0,1.45/0,.725/1.15}{\fill[ink] (\x+\u,\v) circle(2.5pt);}
+}
+\draw[sea,line width=1.2pt] (3.12,.42)--(4.5,.42);
+\foreach \x in {3.12,4.5}{\fill[ink] (\x,.42) circle(2.5pt);}
+\draw[->,rust,line width=1.2pt,shorten >=3pt,shorten <=3pt] (7.55,0)--(8.65,0);
+\foreach \x/\a/\b in {.725/Triangle/{3,6,1},3.81/Digon/{2,2,1},8.1/Joined pair/{6,13,2}}{
+\node[ink,font=\sffamily\small] at (\x,-.52) {\a};
+\node[ink,font=\small] at (\x,-1.03) {$(\b)$};}
+\end{tikzpicture}
+
+{\small Each triple gives $(N,M,\alpha)$ for one component.}
+\end{center}
+\key{Interpretation.} If $M\le2N$, then $0\le L\le2D$. Each unused arc reduces the upper bound on $B$ by six. In particular $D=0$ forces a union of isolated bidirected triangles. The theorem itself permits $M>2N$, which is important because an induced subgraph may exceed the cap.
+
+\sub{Why one extra arc can matter}
+Start with a digon and two isolated bidirected triangles. Here $N=8$, $M=14$ and $\alpha=3$. Only the two vertices of the digon lie outside isolated triangles. Add one arc from one triangle to the other. This leaves $\alpha$ unchanged, since a cycle cannot use the new arc. Both triangles cease to be isolated. Thus $B$ rises from two to eight while $L$ falls from two to one and $D$ stays at one. Both graphs attain equality.
+
+\parthead{8.1}{Deleting vertices and counting triangles}
+Put $\Phi(G)=14\alpha(G)+2M(G)+q(G)-9N(G)$. The function is additive over weak components. Removing an isolated bidirected triangle preserves $\Phi$, as that component contributes zero. Call a graph \emph{reduced} when it has no isolated bidirected triangle. A reduced graph can still contain many bidirected triangles.
+
+\sub{Deletion estimate}
+Let $G$ be reduced. Choose a nonempty vertex set $U$ with a vertex $x$ having either no outneighbour or no inneighbour outside $U$. Write $H=G-U$, $v=|U|$, $i$ for the number of arcs internal to $U$, and $b$ for the number crossing between $U$ and $H$ in either direction. Let $t=q(H)$. Strip the $t$ isolated triangles from $H$ to obtain a reduced graph $R$.
+
+An acyclic set of $H$ extends by $x$ as a source or sink. Thus $\alpha(G)\ge\alpha(H)+1$. Since $q(G)=0$ and $\Phi(H)=\Phi(R)$, we get
+\[
+ \Phi(G)\ \ge\ \Phi(R)+14+2(i+b)-9v-t. \tag{1}
+\]
+If every bidirected triangle in $G$ has at least $j$ crossing arcs to its complement, then $jt\le b$. Indeed, each triangle counted by $t$ has all of its external arcs going to $U$ or coming from $U$. No one crossing arc serves two of these triangles. We can always use $j=1$ in a reduced graph.
+
+\sub{Proof of Theorem 3}
+Induct on the order of a reduced graph, proving nonnegativity and the necessity of the equality conditions together. The empty graph is immediate. For a nonempty reduced graph we choose $U$ so that the increment in (1) is nonnegative and determine when it vanishes.
+
+\key{Case I. A triangle has at most two external arcs.} Take this triangle for $U$. Here $v=3$, $i=6$ and $1\le b\le2$. Some vertex misses all crossing arcs, as required. Since $t\le b$, the increment is
+\[
+ 2b-1-t\ \ge\ b-1\ \ge\ 0.
+\]
+Equality requires $b=t=1$. The unique crossing arc must meet the newly isolated triangle in $H$. Thus $U$ together with that triangle forms one entire joined pair, and $\Phi(R)=0$. The induction hypothesis classifies the rest. In particular the two-crossing case is always strict.
+
+\key{Case II.} Every bidirected triangle has at least three crossing arcs, including the case where there is no triangle. Henceforth $3t\le b$ for any deletion.
+
+\parthead{8.2}{The minimum-degree step}
+Take a vertex $x$ of minimum total degree $p$, counting incoming and outgoing arcs separately. Form $U$ from $x$ and the smaller of its in- and outneighbourhoods. This choice meets the source or sink requirement. Summing the incident degrees on $U$ and using simplicity yields
+\[
+ 2v\le p+2,\qquad pv\le2i+b,\qquad i\le v(v-1).
+\]
+Write $\Delta=14+2(i+b)-9v-t$. The degree sum gives
+\[
+ \Delta\ge14-(9-p)v+b-t. \tag{2}
+\]
+We check all possible sizes of the deletion.
+
+\begin{itemize}
+\item If $v=1$, (2) gives $\Delta\ge5$.
+\item If $v=2$, then $p\ge2$, so $\Delta\ge b-t\ge 2b/3$. A zero increment requires $b=0$ and then $2i\ge4$. Thus $U$ is an isolated digon. Here $t=0$ and equality reduces to equality on $R$.
+\item If $v=3$, then $p\ge4$. If $i\le5$, the degree sum forces $b\ge2$. If $i=6$, Case II gives $b\ge3$. In either event $\Delta\ge b-1-t\ge 2b/3-1>0$.
+\item If $v=4$, then $p\ge6$ and $\Delta\ge14-3\cdot4=2$.
+\item If $v=5$, then $p\ge8$ and $\Delta\ge14-5=9$. For $v\ge6$ we have $p\ge10$, so (2) is again positive.
+\end{itemize}
+
+All deletions have smaller remainder. Equality has only extracted digons and joined pairs. Restoring the initially stripped triangles gives precisely the stated list.
+
+\sub{Sufficiency}
+A digon and a bidirected triangle each admit one acyclic vertex and forbid any two. In a joined pair, at most one vertex per triangle can be selected, and any two chosen one from each form an acyclic set. The component parameters in Theorem 3 now give $\Phi=0$ in each case. Additivity proves the converse. Finally $14D-B-6L=3\Phi(G)$, giving the second formulation. \qed
+
+\sub{The feasible range of unused arcs}
+For completeness, $6\alpha\ge4N-M$ follows by the same minimum-degree deletion on arbitrary graphs. Induct from the empty graph. The required increment is $6+i+b-4v$, at least $6+(p/2-4)v$. Since $p\ge2v-2$, this is at least $(v-2)(v-3)\ge0$ for integral $v$. Rearranging gives $L\le2D$.
+
+\parthead{8.3}{Sharpness and the classical boundary}
+\key{Corollary 4.} For every pair of integers $D,L$ with $0\le L\le2D$, equality can occur at those deficits. The order is allowed to vary.
+
+Take $a$ isolated triangles, $b$ digons and $c$ joined pairs. The parameters are
+\[
+ N=3a+2b+6c,\quad M=6a+2b+13c,\quad \alpha=a+b+2c.
+\]
+Thus $D=b$, $L=2b-c$, $B=2b+6c$. Set $b=D$ and $c=2D-L$, with arbitrary $a\ge0$. This realises equality at every order $14D-6L+3a$. It does not assert attainability at smaller prescribed orders.
+
+\begin{center}
+\begin{tabular}{@{}lrrrrrr@{}}
+\toprule
+Components & $N$ & $M$ & $\alpha$ & $D$ & $L$ & $B$\\\midrule
+One digon & 2 & 2 & 1 & 1 & 2 & 2\\
+One digon and one pair & 8 & 15 & 3 & 1 & 1 & 8\\
+One digon and two pairs & 14 & 28 & 5 & 1 & 0 & 14\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+At $M\le2N$, the last row forces the coefficient 14. Given 14, a digon forces the coefficient of $L$ to be at most six. At $M<2N$ the maximum $B$ for fixed $D\ge1$ and free order is $14D-6$. Consequently 14 is the supremum of $B/D$ under strict sparsity and is never attained there.
+
+For a weakly connected graph with $N>3$ and $M\le2N$, the joined pair exceeds the cap. Equality is impossible. Since $B=N$ and $3\Phi$ is a positive multiple of three,
+\[
+ N+6L+3\le14D.
+\]
+
+\sub{Relation to directed Turán theory}
+In the loopless arc complement, a transitive tournament of order $h$ occurs as a subgraph exactly when $G$ has an acyclic set of that order. Reverse a topological order to see the tournament. In the converse direction the forbidden arcs give a topological order. Extra complement arcs are permitted.
+
+By Brown and Harary's theorem [4,5], the minimum $M$ at fixed $N,\alpha$ is $\sum_i s_i(s_i-1)$ for $\alpha$ balanced part sizes $s_i$. Equality gives disjoint bidirected cliques. When $2\alpha\le N\le3\alpha$, there are $D$ parts of size two and $\alpha-D$ of size three. The minimum is $2N-2D$. For excess $E=M-(2N-2D)$, our inequality becomes
+\[
+ \boxed{B\le 2D+6E}.
+\]
+This describes the loss of exact triangle components above the classical minimum.
+
+
+\sub{Consequence for the path problem}
+For the hosts of Section 1 the arc cap is strict, so $L\ge1$. Hence $D\ge1$ and at most $14D-6$ vertices remain after removing isolated triangle components. To count the possible input bits on those vertices, we retain the exact value of $L$ in Section 9.
+
+\parthead{9}{Exact feedback density}\hypertarget{density}{}
+\sub{From structure to support}
+Return to a coloured host with $M<2N$. Write $D=2N-3k$ and $L=2N-M\ge1$. By \hyperlink{stability}{Theorem 3}, the number $B$ of vertices outside isolated bidirected triangles obeys $B+6L\le14D$. Removing those triangle components leaves precisely
+\[
+ 2B-L\le28D-13L\le28D-13
+\]
+arcs. Terminals in different weak components give constant false lineage. Within one isolated triangle at most six bits can matter. In every other nonconstant case only the remaining arcs can matter. Since $D\ge1$, at most $28D-13$ bits suffice. Full satisfying minterms on $m'$ relevant bits use at most $(m'+1)2^{m'}$ wires, so $\log(2+W)=O(D)$.
+
+\sub{Exact feasibility and padding}
+Necessarily $3k<2N$. Conversely for $3k\le2N$, put $a=\lfloor k/2\rfloor$, $b=k\bmod 2$, $c=N-3a-2b$. Here $2c=D-b\ge0$ by parity. Use $a$ isolated bidirected triangles, $b$ digons and $c$ isolated vertices. The minimum is $2a+b=k$, both directed degrees are at most two, and the deficit $2b+2c$ is positive for $D>0$. Equality in the weak arc cap is allowed for padding.
+
+\sub{Proof of Theorem 2}
+Fix $\varepsilon$ and choose an integer $P_0\ge\max\{2,R_0,1/\varepsilon\}$. Since $N\le P_0k$, the integer $j=\lfloor D/(2P_0-3)\rfloor$ satisfies $j\le k$ and $3(k-j)\le2(N-P_0j)$. For $j\ge1$ take Theorem 1 on $P_0j$ vertices with minimum $j$. Keep both terminals in that host and pad the remaining $N-P_0j$ vertices with minimum $k-j$ as above. The hard host may itself contain isolated vertices. Its strict arc bound ensures strictness overall. The minimum adds and the lineage is unchanged.
+
+For $D\ge2(2P_0-3)$, $\log(2+W)\ge\beta j\log P_0\ge\beta D\log P_0/(2(2P_0-3))$. For smaller $D$ the trivial lower bound one suffices, including $j=0$. This proves the matching order. \qed
+
+\sub{What the exact minimum changes}
+With $N=3r$ and $k=2r-1$, $D=3$ and log-size stays bounded. A budget of \emph{at most} $k$ instead permits $k'=\lfloor cN\rfloor$ for a sufficiently small positive constant $c$, giving linear log-size by Theorem 1. Requiring weak connectivity would also change the range, since Section 8.3 gives $N+6L+3\le14D$ for connected hosts on more than three vertices under the arc cap.
+
+\parthead{10}{Scope and related work}
+Combining Theorems 1 and 2 at threshold $R_0$ gives, for all feasible $k\ge1$,
+\[
+ \log(2+W(N,k))=\Omega\big(\min\{k\log(1+N/k),\,2N-3k\}\big).
+\]
+At $k=\lfloor N/\log N\rfloor$ this yields $\Omega(N\log\log N/\log N)$ in log-size. The general minterm estimate gives $O(N)$. Section 6 settles the order for the block construction alone. The gap over all sparse hosts at this scale remains unresolved here.
+
+\sub{Representation bounds}
+The graph-CNF lower bound belongs to [1]. Amarilli et al. [2, Proposition 5.1] already transfer hard monotone CNFs to path-query provenance using families of labelled one-way path queries and instances. Here the alternating rule and terminal-pair question are fixed, while vertex simplicity creates the incompatibility between the two stages. The feedback minimum is controlled independently of input settings for the designated bypass bits.
+
+Mengel and Vinall-Smeeth [3, Theorem B.1] prove an exponential lower bound for deterministic DNNF for connectivity on depth-three DAGs. Their determinism requirement restricts OR gates. Our witnesses allow overlap at OR gates and use cyclic hosts. The graph CNF itself has a linear-size ordinary monotone circuit, one disjunction per edge followed by conjunction. No unrestricted circuit separation follows.
+
+
+\sub{Directed Turán theory and acyclic sets}
+The case $D=0$ at the cap is classical. The edit stability lemma [5, Lemma 4.3] permits a quadratic number of edits at a fixed forbidden tournament order. Here the order $\alpha+1$ grows, and a single added arc can destroy two exact triangle components.
+
+Gruber [6] bounds the acyclic order from below by the sum of reciprocal outdegrees shifted by one. Akbari et al. [7] use in- and outneighbourhoods simultaneously. Asgarli et al. [8] refine the latter estimate by neighbourhood and variance arguments. These are natural comparisons for the acyclic-set parameter. The proof in Sections 8.1 and 8.2 tracks the cost of isolating a triangle under deletion.
+
+\sub{Computational evidence and proof scope}
+The graph theorem in Section 8 is formalised in Lean 4.26.0. For the representation results, \texttt{Blocks.lean} checks the mask and slot semantics, existential elimination and a list freshness identity. \texttt{Arithmetic.lean} supplies integer capacity and padding lemmas. The concrete routing, degree conversion, cycle packing, DNNF size estimates and asymptotic results rely on written arguments.
+
+The original tests cover 285 alternating hosts and 4,306 settings, plus 87 hosts and 630 settings for three additional patterns. A second implementation checks the all-arc supports and degree projection on 305 alternating hosts. The packing suite checks 2,378 instances. These tests do not measure minimum circuit size. The supplement records precise test coverage.
+
+\parthead{11}{Formal verification and references}
+\sub{Lean statement of Theorem 3}
+The accompanying Lean 4.26.0 sources use only \texttt{Std}. A graph consists of a duplicate-free finite vertex list and a zero-diagonal adjacency function with values in $\{0,1\}$. An acyclic set is witnessed by an ordering of distinct vertices with no backward arc. We use this standard topological characterisation as the definition. The minimum number of deleted vertices is $N-\alpha$.
+
+\texttt{Trim} removes a triple with six internal arcs and zero external arcs at each step until no such triple remains. Other components are unaffected. Thus its parameter $q$ counts exactly the isolated triangles. \texttt{Tiles} recognises a decomposition of the remainder into digons and joined pairs. \texttt{Sharp.full} proves the first inequality and equality equivalence for every maximum and every exhaustive removal. Existence of both follows from \texttt{maximumExists} and \texttt{trim\_exists}. \texttt{Sharp.capped} and \texttt{Sharp.boundary} give the deficit formulations. \texttt{Sharp.Examples.attain} constructs all nonnegative feasible deficit pairs with no isolated triangles. The literature comparison is external to Lean.
+
+
+The verification package audits 84 named theorems, including 58 in the structural proof. An independent finite check covered all 1,052,741 labelled loopless digraphs on one to five vertices, including graphs above the cap.
+
+\sub{Contributions}
+The author, zeptjan, directed the project and selected the research questions. ChatGPT assisted with the mathematics, manuscript, formalisation and tests. Separate AI reviews contributed proofs, examples and verification, including the sharp constant 14 and the equality classification. See the \href{https://github.com/zeptjan/alternating-paths-dnnf/blob/main/CONTRIBUTORS.md}{contribution record} for details. Independent human review and priority checks remain open.
+
+\sub{References}
+\small
+[1] S. Bova, F. Capelli, S. Mengel and F. Slivovsky, \href{https://arxiv.org/abs/1411.1995v3}{\emph{A strongly exponential separation of DNNFs from CNF formulas}}, version 3, Theorem 4.
+
+[2] A. Amarilli, T. van Bremen, O. Gaspard and K. S. Meel, \href{https://lmcs.episciences.org/17113/pdf}{\emph{Approximating queries on probabilistic graphs}}, LMCS 21(4), 2025, Proposition 5.1.
+
+[3] S. Mengel and H. Vinall-Smeeth, \href{https://arxiv.org/abs/2612.18629v1}{\emph{New compilation lower bounds for lineages}}, preprint, Theorem B.1.
+
+[4] W. G. Brown and F. Harary, \emph{Extremal digraphs}, Colloq. Math. Soc. J. Bolyai 4 (1970), 135--198. Attribution and formulation via [5, Lemma 4.1 and reference 12].
+
+[5] D. Kühn, D. Osthus, T. Townsend and Y. Zhao, \href{https://arxiv.org/abs/1404.6178v2}{\emph{On the structure of oriented graphs and digraphs with forbidden tournaments or cycles}}, Lemmas 4.1 and 4.3.
+
+[6] H. Gruber, \href{https://arxiv.org/abs/1101.1291v2}{\emph{Bounding the feedback vertex number of digraphs in terms of vertex degrees}}, Theorem 4 and Corollary 5.
+
+[7] S. Akbari, A. H. Ghodrati, A. Jabalameli and M. Saghafian, \href{https://arxiv.org/abs/1711.06293}{\emph{Chromatic number and dichromatic polynomial of digraphs}}, Theorem 2.
+
+[8] S. Asgarli, D. Falkenhagen and K. Hoshi, \href{https://doi.org/10.7151/dmgt.2642}{\emph{Improved lower bounds for the maximum order of an induced acyclic subgraph}}, Theorems 2.2 and 5.1.
+\end{document}
+

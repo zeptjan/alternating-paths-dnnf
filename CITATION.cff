@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "Please cite Paper V by zeptjan, including the revision and the commit used for verification."
+title: "DNNF size for alternating simple paths at exact feedback number"
+type: software
+authors:
+  - name: zeptjan
+version: "3"
+repository-code: "https://github.com/zeptjan/alternating-paths-dnnf"
+license: MIT
+preferred-citation:
+  type: unpublished
+  title: "DNNF size for alternating simple paths at exact feedback number"
+  authors:
+    - name: zeptjan
+  year: 2026
+  version: "3"
+  url: "https://github.com/zeptjan/alternating-paths-dnnf/blob/main/paper/Paper-V.pdf"
+  license: CC-BY-4.0

@@ -1,0 +1,90 @@
+Lean (version 4.26.0
+Building Base
+Building Sets
+Building Degree
+Building Forward
+Building Sharp
+'Sharp.full' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sharp.capped' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sharp.maximumExists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sharp.trim_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+Building Components
+Building Extremal
+'Sharp.Examples.attain' depends on axioms: [propext, Classical.choice, Quot.sound]
+Building Boundary
+'Sharp.boundary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sharp.tilesClean' depends on axioms: [propext, Classical.choice, Quot.sound]
+Building Blocks
+'Blocks.free_iff' depends on axioms: [propext]
+'Blocks.slot_law' depends on axioms: [propext, Quot.sound]
+'Blocks.realises' depends on axioms: [propext, Quot.sound]
+'Blocks.join_fresh' depends on axioms: [propext, Quot.sound]
+Building Arithmetic
+'VBounds.exponential' depends on axioms: [propext, Quot.sound]
+'VBounds.tangent' depends on axioms: [propext, Quot.sound]
+'VBounds.listBound' depends on axioms: [propext, Quot.sound]
+'VBounds.price' depends on axioms: [propext, Quot.sound]
+'VBounds.capacity' depends on axioms: [propext, Quot.sound]
+'VBounds.fits' depends on axioms: [propext, Quot.sound]
+'VBounds.exceptions' depends on axioms: [propext, Quot.sound]
+'VBounds.stability' depends on axioms: [propext, Quot.sound]
+'VBounds.remainingArcs' depends on axioms: [propext, Quot.sound]
+'VBounds.padding' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VBounds.split' depends on axioms: [propext, Classical.choice, Quot.sound]
+Building Extension
+'Referee.witness' does not depend on any axioms
+'Referee.colour' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Referee.compatible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Referee.noCycle' does not depend on any axioms
+'Referee.saturated' does not depend on any axioms
+'Referee.twoDrop' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Referee.threeDrop' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Referee.chord' depends on axioms: [propext, Quot.sound]
+'Referee.dense' depends on axioms: [propext, Quot.sound]
+'Referee.inductionStep' depends on axioms: [propext, Quot.sound]
+'Referee.sharp' depends on axioms: [propext, Quot.sound]
+Axiom audit passed for 84 named theorems
+n=1 capped=1 sharp-equality (all densities)=0
+n=2 capped=4 sharp-equality (all densities)=1
+n=3 capped=64 sharp-equality (all densities)=1
+n=4 capped=3797 sharp-equality (all densities)=3
+n=5 capped=616666 sharp-equality (all densities)=10
+all=1052741 equalities=15 capped=620532 strict=435280 orders=74091441 T nonempty=3741144 backward T edges=62160
+N=1 digraphs=1 order checks=1 strict at largest k=1 zero slack=0
+N=2 digraphs=4 order checks=8 strict at largest k=1 zero slack=0
+N=3 digraphs=64 order checks=384 strict at largest k=38 zero slack=1
+N=4 digraphs=3797 order checks=91128 strict at largest k=343 zero slack=0
+N=5 digraphs=616666 order checks=73999920 strict at largest k=130 zero slack=0
+PASS graphs=620532 strict=435280 orders=74091441
+Running pairs
+All cross-arc sets tested: 262144
+Equality with no cross arcs: 1
+Equality with one cross arc: 18
+Equality with two or more cross arcs: 0
+Smallest positive difference: 6
+Running test
+digon 285 templates 4306 assignments passed
+unequal cycles 29 templates 210 assignments passed
+S 29 templates 210 assignments passed
+R 29 templates 210 assignments passed
+Running blocks
+Ascending counterexample, N M blocks exact-k: 65 87 2 1
+pattern 0 ['01', '10'] templates 285 settings 4306
+pattern 1 ['aa', 'ac', 'bb', 'cb'] templates 29 settings 210
+pattern 2 ['ac', 'ad', 'be', 'cb', 'da', 'eb', 'ed'] templates 29 settings 210
+pattern 3 ['ab', 'ba', 'bb'] templates 29 settings 210
+20 additional descending-order count tests passed
+Fresh-bit monomial comparison and binary tree projection: 305
+widths 299592 splits 613379 j=0 174448 j=1 44996 fits 999
+union bound bracket 0.04170909848164272
+sharp sample n M alpha 2 2 1
+sharp sample n M alpha 8 15 3
+sharp sample n M alpha 14 28 5
+1400 additional random digraphs passed
+Running budgets
+PASS widths 299592 splits 613379 fit tests 999
+Running original_packing
+All labelled graphs for six block partitions: 2186
+Randomised cases for k=1..64: 192
+Total: 2378 largest vertex count: 50440
+Verified k disjoint fixed cycles and full-template deletion certificate in every case.

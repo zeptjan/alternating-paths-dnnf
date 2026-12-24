@@ -1,0 +1,16 @@
+*.olean
+*.ilean
+*.olean.*
+.lake/
+__pycache__/
+*.pyc
+fresh-logs/
+paper/*.aux
+paper/*.log
+paper/*.out
+paper/*.synctex.gz
+docs/*.aux
+docs/*.log
+docs/*.out
+docs/*.synctex.gz
+build/
